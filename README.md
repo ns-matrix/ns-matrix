@@ -60,8 +60,8 @@ The newest eligible public repository, selected automatically from GitHub metada
 <p align="center">Independent static website based on supplied desktop/mobile mockups. Six separate pages; original layouts selected at 768px. Run `python -m http.server 8000` and open http://localhost:8000.</p>
 
 <hr/>
-<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-11-30 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-11-30</p>
-<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/karmafireprotection_Backup/commit/c86818e9c65824729d88001891f9d5a47c273b00">Refresh admin cache for content preview</a></p></div>
+<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-11-30 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-01</p>
+<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/karmafireprotection_Backup/commit/c35f43556d4f301beaa9f76d543608fbfbcd6058">Refresh review and session assets</a></p></div>
 <p align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup">VIEW PROJECT &nbsp; ↗</a></p>
 </td></tr>
 <tr><td bgcolor="#E65EAA" height="3"></td></tr>
