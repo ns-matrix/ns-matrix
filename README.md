@@ -54,15 +54,15 @@ The newest eligible public repository, selected automatically from GitHub metada
 <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#101B29">
 <tr><td bgcolor="#78E4DF" height="4"></td></tr>
 <tr><td align="center" style="padding:26px 18px;">
-<a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-matrix-logo.svg" width="112" alt="NX Matrix logo" /></a>
+<a href="https://github.com/ns-matrix/karma-fire-protection0"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-matrix-logo.svg" width="112" alt="NX Matrix logo" /></a>
 <p align="center"><sub>✦ &nbsp; NX MATRIX / FEATURED BUILD &nbsp; · &nbsp; LATEST COMMIT · PUBLIC REPOSITORY</sub></p>
-<h2 align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup">🚀 karmafireprotection_Backup</a></h2>
-<p align="center">Independent static website based on supplied desktop/mobile mockups. Six separate pages; original layouts selected at 768px. Run `python -m http.server 8000` and open http://localhost:8000.</p>
+<h2 align="center"><a href="https://github.com/ns-matrix/karma-fire-protection0">🚀 karma-fire-protection0</a></h2>
+<p align="center">Backup</p>
 
 <hr/>
-<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-11-30 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-05</p>
-<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/karmafireprotection_Backup/commit/300aa145873a2a28d94d6b4bad023e57f20a7fc3">Use supplied Karma emblem as browser favicon</a></p></div>
-<p align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup">VIEW PROJECT &nbsp; ↗</a></p>
+<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-11-25 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-05</p>
+<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/karma-fire-protection0/commit/fea9eba0aeb2c8350653b3b0589f3b2afaa2ca3f">Use dark-background logo in admin login and responsive dashboard</a></p></div>
+<p align="center"><a href="https://github.com/ns-matrix/karma-fire-protection0">VIEW PROJECT &nbsp; ↗</a></p>
 </td></tr>
 <tr><td bgcolor="#E65EAA" height="3"></td></tr>
 </table>
