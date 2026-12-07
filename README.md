@@ -54,15 +54,15 @@ The newest eligible public repository, selected automatically from GitHub metada
 <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#101B29">
 <tr><td bgcolor="#78E4DF" height="4"></td></tr>
 <tr><td align="center" style="padding:26px 18px;">
-<a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-matrix-logo.svg" width="112" alt="NX Matrix logo" /></a>
+<a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-matrix-logo.svg" width="112" alt="NX Matrix logo" /></a>
 <p align="center"><sub>✦ &nbsp; NX MATRIX / FEATURED BUILD &nbsp; · &nbsp; LATEST COMMIT · PUBLIC REPOSITORY</sub></p>
-<h2 align="center"><a href="https://github.com/ns-matrix/AutoTest">🚀 AutoTest</a></h2>
-<p align="center">Run RUN_WINDOWS.cmd and open http://127.0.0.1:3030. Use only authorized test environments. Explicit interaction checkbox permits real website actions; even tab/search controls can have side effects. Automatic planning is restricted to discovered role=tab and input[type=search] controls plus visibility checks. State discovery is bounded and not exhaustive; positional selectors may become stale. Manual mode opens a headed browser and records click/change events, redacts values, captures best-effort after screenshots only. Stop via dashboard. Manual replay is deliberately blocked. Automatic replay uses saved ordered steps and compares aligned verdicts; reauthorize interactions. Replay last run is available in current dashboard session. Reports and saved workflow may contain confidential data including explicit test values, screenshots and API data. Keep local; enable vision only with permission to transmit screenshots to configured gateway. Vision requires compatible chat-completions model; failures are reported. Theme extracts computed text/accent/font and candidate logo; custom fonts/icons not bundled. Print using browser. API association is temporal, not proof of causality. No full browser or gateway verification performed. Run python -m pytest -q after installing pytest for five smoke/unit checks.</p>
+<h2 align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup">🚀 karmafireprotection_Backup</a></h2>
+<p align="center">Independent static website based on supplied desktop/mobile mockups. Six separate pages; original layouts selected at 768px. Run `python -m http.server 8000` and open http://localhost:8000.</p>
 
 <hr/>
-<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-12-01 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-07</p>
-<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/AutoTest/commit/d9a7594a1649ea6947a6f305f2812728d55fae69">Replace repository with AutoTest-Next code</a></p></div>
-<p align="center"><a href="https://github.com/ns-matrix/AutoTest">VIEW PROJECT &nbsp; ↗</a></p>
+<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-11-30 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-07</p>
+<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/karmafireprotection_Backup/commit/36966d0b4560471743901ffeeecbd723e8e66133">Merge pull request #8 from ns-matrix/audit/performance-security-20261207</a></p></div>
+<p align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup">VIEW PROJECT &nbsp; ↗</a></p>
 </td></tr>
 <tr><td bgcolor="#E65EAA" height="3"></td></tr>
 </table>
