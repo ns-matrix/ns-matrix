@@ -56,15 +56,15 @@ The newest eligible public repository, selected automatically from GitHub metada
 <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#101B29">
 <tr><td bgcolor="#78E4DF" height="4"></td></tr>
 <tr><td align="center" style="padding:26px 18px;">
-<a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-matrix-logo.svg" width="112" alt="NX Matrix logo" /></a>
+<a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-pixel.svg" width="112" alt="NX Matrix logo" /></a>
 <p align="center"><sub>✦ &nbsp; NX MATRIX / FEATURED BUILD &nbsp; · &nbsp; LATEST COMMIT · PUBLIC REPOSITORY</sub></p>
-<h2 align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup">🚀 karmafireprotection_Backup</a></h2>
-<p align="center">Independent static website based on supplied desktop/mobile mockups. Six separate pages; original layouts selected at 768px. Run `python -m http.server 8000` and open http://localhost:8000.</p>
+<h2 align="center"><a href="https://github.com/ns-matrix/nx-tools">🚀 nx-tools</a></h2>
+<p align="center">Build once. Deploy automatically. Run anywhere.</p>
 
 <hr/>
-<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-11-30 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-08</p>
-<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/karmafireprotection_Backup/commit/7a29c0faf55fd3523140e9cc4d2646726b188e44">Explain missing review credentials and skip unconfigured scheduled jobs safely</a></p></div>
-<p align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup">VIEW PROJECT &nbsp; ↗</a></p>
+<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-12-08 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-08</p>
+<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/nx-tools/commit/fc7e5b80055a16457c5831e8da9aa23ce08dd794">Redesign repository README with pixel branding, architecture, CI/CD and live metrics</a></p></div>
+<p align="center"><a href="https://github.com/ns-matrix/nx-tools">VIEW PROJECT &nbsp; ↗</a></p>
 </td></tr>
 <tr><td bgcolor="#E65EAA" height="3"></td></tr>
 </table>
@@ -75,7 +75,11 @@ The newest eligible public repository, selected automatically from GitHub metada
 Automatically displays the five most recently pushed eligible public repositories. Refreshed every six hours by GitHub Actions; the source icons and timestamps are linked to their repositories.
 
 <!-- AUTO:RECENT_REPOS:START -->
-_Recent repositories appear after the next scheduled workflow run._
+<table width="100%"><tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-pixel.svg" width="44" height="44" alt="nx-tools icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></b><br/><sub>Explore the source code and recent updates.</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-08</sub></td></tr>
+<tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="44" height="44" alt="karmafireprotection_Backup icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/karmafireprotection_Backup">karmafireprotection_Backup</a></b><br/><sub>Explore the source code and recent updates.</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-08</sub></td></tr>
+<tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="44" height="44" alt="AutoTest icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></b><br/><sub>Explore the source code and recent updates.</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-07</sub></td></tr>
+<tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/karma-fire-protection0"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="44" height="44" alt="karma-fire-protection0 icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/karma-fire-protection0">karma-fire-protection0</a></b><br/><sub>Backup</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-05</sub></td></tr>
+<tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/karma-fire-protection"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="44" height="44" alt="karma-fire-protection icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/karma-fire-protection">karma-fire-protection</a></b><br/><sub>Website</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-05</sub></td></tr></table>
 <!-- AUTO:RECENT_REPOS:END -->
 
 ## TECH HUB · REPOSITORY LANGUAGE ANALYTICS
