@@ -95,7 +95,7 @@ def repo_icon(repo):
         )):
             continue
         leaf = low.rsplit("/", 1)[-1]
-        if not any(key in leaf for key in ("logo", "favicon", "app-icon", "app_icon", "brand", "icon")):
+        if low != "assets/nx-pixel.svg" and not any(key in leaf for key in ("logo", "favicon", "app-icon", "app_icon", "brand", "icon")):
             continue
         score = 0
         if low == "assets/nx-pixel.svg": score += 140
