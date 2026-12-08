@@ -83,6 +83,9 @@ def repo_icon(repo):
     name = repo.get("name") or ""
     branch = repo.get("default_branch") or "main"
     paths = repository_tree(repo)
+    if "assets/nx-pixel.svg" in paths:
+        from urllib.parse import quote
+        return f"https://raw.githubusercontent.com/{OWNER}/{quote(name, safe='')}/{quote(branch, safe='')}/assets/nx-pixel.svg"
     picks = []
     for path in paths:
         low = path.lower()
@@ -95,14 +98,14 @@ def repo_icon(repo):
         )):
             continue
         leaf = low.rsplit("/", 1)[-1]
-        if low != "assets/nx-pixel.svg" and not any(key in leaf for key in ("logo", "favicon", "app-icon", "app_icon", "brand", "icon")):
+        if low != "assets/nx-pixel.svg" and not any(key in leaf for key in ("logo", "favicon", "fevicon", "app-icon", "app_icon", "brand", "icon")):
             continue
         score = 0
         if low == "assets/nx-pixel.svg": score += 140
         if low == "assets/logo.png": score += 130
         if low in ("logo.svg", "logo.png", "favicon.svg", "favicon.png"): score += 120
         if leaf.startswith("logo"): score += 70
-        if "favicon" in leaf: score += 60
+        if "favicon" in leaf or "fevicon" in leaf: score += 100
         if "logo-light" in leaf: score += 32
         if "logo-dark" in leaf: score += 20
         if path.count("/") <= 2: score += 25
@@ -133,8 +136,8 @@ def recent_repositories(repos):
         icon = repo_icon(repo)
         rows.append(
             '<tr>'
-            '<td align="center" valign="middle" width="85">'
-            f'<a href="{html.escape(url, quote=True)}"><img src="{html.escape(icon, quote=True)}" width="54" height="54" alt="{html.escape(name, quote=True)} logo"/></a>'
+            '<td align="center" valign="middle" width="100">'
+            f'<a href="{html.escape(url, quote=True)}"><img src="{html.escape(icon, quote=True)}" width="64" alt="{html.escape(name, quote=True)} logo"/></a>'
             '</td><td align="left" valign="middle">'
             f'<b><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></b><br/>'
             f'<sub>{html.escape(desc)}</sub><br/>'
@@ -142,7 +145,7 @@ def recent_repositories(repos):
             '</td></tr>'
         )
     return (
-        '<table align="center" width="85%" cellpadding="12" cellspacing="0">'
+        '<table align="center" width="100%">'
         + "\n".join(rows)
         + '</table>'
     )
@@ -227,11 +230,11 @@ def get_latest_activity_project(repos):
         f'{html.escape(commit_subject)}</a></sub></p>'
     ) if commit_subject else ""
     return "\n".join([
-        '<table align="center" width="78%" border="0" cellpadding="14" cellspacing="0">',
-        '<tr><td align="center" bgcolor="#101B29">',
-        f'<a href="{html.escape(url, quote=True)}"><img src="{html.escape(logo, quote=True)}" width="82" height="82" alt="{html.escape(name, quote=True)} logo" /></a>',
+        '<table align="center" width="100%">',
+        '<tr><td align="center">',
+        f'<a href="{html.escape(url, quote=True)}"><img src="{html.escape(logo, quote=True)}" width="104" alt="{html.escape(name, quote=True)} logo" /></a>',
         '<p align="center"><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>',
-        f'<h3 align="center"><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></h3>',
+        f'<h2 align="center"><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></h2>',
         f'<p align="center">{html.escape(description)}</p>',
         f'<p align="center"><sub>{html.escape(language)} &nbsp;·&nbsp; Last push {last_push}</sub></p>',
         commit,
