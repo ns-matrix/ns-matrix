@@ -60,8 +60,8 @@ The newest eligible public repository, selected automatically from GitHub metada
 <p align="center">Independent static website based on supplied desktop/mobile mockups. Six separate pages; original layouts selected at 768px. Run `python -m http.server 8000` and open http://localhost:8000.</p>
 
 <hr/>
-<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-11-30 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-07</p>
-<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/karmafireprotection_Backup/commit/36966d0b4560471743901ffeeecbd723e8e66133">Merge pull request #8 from ns-matrix/audit/performance-security-20261207</a></p></div>
+<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-11-30 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-08</p>
+<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/karmafireprotection_Backup/commit/7a29c0faf55fd3523140e9cc4d2646726b188e44">Explain missing review credentials and skip unconfigured scheduled jobs safely</a></p></div>
 <p align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup">VIEW PROJECT &nbsp; ↗</a></p>
 </td></tr>
 <tr><td bgcolor="#E65EAA" height="3"></td></tr>
