@@ -53,21 +53,16 @@ This GitHub profile is the technical home of NX Matrix: source code, engineering
 <p align="center"><sub>Latest public build · updated automatically from GitHub</sub></p>
 
 <!-- AUTO:LATEST_PROJECT:START -->
-<table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#101B29">
-<tr><td bgcolor="#78E4DF" height="4"></td></tr>
-<tr><td align="center" style="padding:26px 18px;">
-<a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-pixel.svg" width="112" alt="NX Matrix logo" /></a>
-<p align="center"><sub>✦ &nbsp; NX MATRIX / FEATURED BUILD &nbsp; · &nbsp; LATEST COMMIT · PUBLIC REPOSITORY</sub></p>
-<h2 align="center"><a href="https://github.com/ns-matrix/nx-tools">🚀 nx-tools</a></h2>
+<table align="center" width="78%" border="0" cellpadding="14" cellspacing="0">
+<tr><td align="center" bgcolor="#101B29">
+<a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/web/apps/invoice-generator/v3.2/logo.svg" width="82" height="82" alt="nx-tools logo" /></a>
+<p align="center"><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>
+<h3 align="center"><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></h3>
 <p align="center">Build once. Deploy automatically. Run anywhere.</p>
-
-<hr/>
-<p align="center"><b>LANGUAGE</b> &nbsp; HTML &nbsp;&nbsp; <b>CREATED</b> &nbsp; 2026-12-08 &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; 2026-12-08</p>
-<div align="center"><p><b>LATEST COMMIT</b><br/><a href="https://github.com/ns-matrix/nx-tools/commit/fc7e5b80055a16457c5831e8da9aa23ce08dd794">Redesign repository README with pixel branding, architecture, CI/CD and live metrics</a></p></div>
-<p align="center"><a href="https://github.com/ns-matrix/nx-tools">VIEW PROJECT &nbsp; ↗</a></p>
-</td></tr>
-<tr><td bgcolor="#E65EAA" height="3"></td></tr>
-</table>
+<p align="center"><sub>HTML &nbsp;·&nbsp; Last push 2026-12-08</sub></p>
+<p align="center"><sub>Latest commit: <a href="https://github.com/ns-matrix/nx-tools/commit/af89f9ba04716221c3f234c26c2c8d181cb56d92">Center technology and repository metrics table in README</a></sub></p>
+<p align="center"><a href="https://github.com/ns-matrix/nx-tools"><b>View repository</b></a></p>
+</td></tr></table>
 <!-- AUTO:LATEST_PROJECT:END -->
 
 <h2 align="center">LATEST REPOSITORIES · AUTO-REFRESHED</h2>
@@ -75,11 +70,11 @@ This GitHub profile is the technical home of NX Matrix: source code, engineering
 <p align="center"><sub>Five recently pushed public repositories · refreshed every six hours. Each card links to its source repository and uses its own tracked logo when available.</sub></p>
 
 <!-- AUTO:RECENT_REPOS:START -->
-<table width="100%"><tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-pixel.svg" width="44" height="44" alt="nx-tools icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></b><br/><sub>Explore the source code and recent updates.</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-08</sub></td></tr>
-<tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="44" height="44" alt="karmafireprotection_Backup icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/karmafireprotection_Backup">karmafireprotection_Backup</a></b><br/><sub>Explore the source code and recent updates.</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-08</sub></td></tr>
-<tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="44" height="44" alt="AutoTest icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></b><br/><sub>Explore the source code and recent updates.</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-07</sub></td></tr>
-<tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/karma-fire-protection0"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="44" height="44" alt="karma-fire-protection0 icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/karma-fire-protection0">karma-fire-protection0</a></b><br/><sub>Backup</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-05</sub></td></tr>
-<tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/karma-fire-protection"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="44" height="44" alt="karma-fire-protection icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/karma-fire-protection">karma-fire-protection</a></b><br/><sub>Website</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-05</sub></td></tr></table>
+<table align="center" width="85%" cellpadding="12" cellspacing="0"><tr><td align="center" valign="middle" width="85"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/web/apps/invoice-generator/v3.2/logo.svg" width="54" height="54" alt="nx-tools logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></b><br/><sub>Browse the source code and updates.</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr>
+<tr><td align="center" valign="middle" width="85"><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/karmafireprotection_Backup/main/assets/logo.png" width="54" height="54" alt="karmafireprotection_Backup logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/karmafireprotection_Backup">karmafireprotection_Backup</a></b><br/><sub>Browse the source code and updates.</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr>
+<tr><td align="center" valign="middle" width="85"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="54" height="54" alt="AutoTest logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></b><br/><sub>Browse the source code and updates.</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-07</sub></td></tr>
+<tr><td align="center" valign="middle" width="85"><a href="https://github.com/ns-matrix/karma-fire-protection0"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection0/main/assets/logos/logo-light.webp" width="54" height="54" alt="karma-fire-protection0 logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/karma-fire-protection0">karma-fire-protection0</a></b><br/><sub>Backup</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-05</sub></td></tr>
+<tr><td align="center" valign="middle" width="85"><a href="https://github.com/ns-matrix/karma-fire-protection"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection/main/assets/logos/logo-light.webp" width="54" height="54" alt="karma-fire-protection logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/karma-fire-protection">karma-fire-protection</a></b><br/><sub>Website</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-05</sub></td></tr></table>
 <!-- AUTO:RECENT_REPOS:END -->
 
 ## TECH HUB · REPOSITORY LANGUAGE ANALYTICS
@@ -97,7 +92,10 @@ This visual is generated from GitHub's language-byte statistics across public, n
 <p align="center">A curated baseline plus technologies detected from current public repositories. New languages and supported dependency frameworks appear automatically in the scheduled refresh.</p>
 
 <!-- AUTO:ENGINEERING_TOOLKIT:START -->
-<p align="center"><sub>Automatically generated toolkit appears after the refresh workflow.</sub></p>
+<p align="center"><sub>Core toolkit · curated baseline</sub></p>
+<p align="center"><img src="https://img.shields.io/badge/Python-123D2B?style=flat-square&amp;logo=python&amp;logoColor=A7F3D0" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-123D2B?style=flat-square&amp;logo=javascript&amp;logoColor=A7F3D0" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-123D2B?style=flat-square&amp;logo=typescript&amp;logoColor=A7F3D0" alt="TypeScript" /> <img src="https://img.shields.io/badge/Java-123D2B?style=flat-square&amp;logo=openjdk&amp;logoColor=A7F3D0" alt="Java" /> <img src="https://img.shields.io/badge/React-123D2B?style=flat-square&amp;logo=react&amp;logoColor=A7F3D0" alt="React" /> <img src="https://img.shields.io/badge/Node.js-123D2B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=A7F3D0" alt="Node.js" /> <img src="https://img.shields.io/badge/FastAPI-123D2B?style=flat-square&amp;logo=fastapi&amp;logoColor=A7F3D0" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-123D2B?style=flat-square&amp;logo=postgresql&amp;logoColor=A7F3D0" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Git-123D2B?style=flat-square&amp;logo=git&amp;logoColor=A7F3D0" alt="Git" /> <img src="https://img.shields.io/badge/Docker-123D2B?style=flat-square&amp;logo=docker&amp;logoColor=A7F3D0" alt="Docker" /> <img src="https://img.shields.io/badge/Ollama-123D2B?style=flat-square&amp;logo=ollama&amp;logoColor=A7F3D0" alt="Ollama" /> <img src="https://img.shields.io/badge/Scikit-learn-123D2B?style=flat-square&amp;logo=scikitlearn&amp;logoColor=A7F3D0" alt="Scikit-learn" /></p>
+<p align="center"><sub>Also detected in public repositories</sub></p>
+<p align="center"><img src="https://img.shields.io/badge/CSS-123D2B?style=flat-square&amp;logo=css3&amp;logoColor=A7F3D0" alt="CSS" /> <img src="https://img.shields.io/badge/Express-123D2B?style=flat-square&amp;logo=express&amp;logoColor=A7F3D0" alt="Express" /> <img src="https://img.shields.io/badge/HTML-123D2B?style=flat-square&amp;logo=html5&amp;logoColor=A7F3D0" alt="HTML" /> <img src="https://img.shields.io/badge/Kotlin-123D2B?style=flat-square&amp;logo=kotlin&amp;logoColor=A7F3D0" alt="Kotlin" /> <img src="https://img.shields.io/badge/NumPy-123D2B?style=flat-square&amp;logo=numpy&amp;logoColor=A7F3D0" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-123D2B?style=flat-square&amp;logo=pandas&amp;logoColor=A7F3D0" alt="Pandas" /> <img src="https://img.shields.io/badge/Playwright-123D2B?style=flat-square&amp;logo=playwright&amp;logoColor=A7F3D0" alt="Playwright" /> <img src="https://img.shields.io/badge/Shell-123D2B?style=flat-square&amp;logo=gnubash&amp;logoColor=A7F3D0" alt="Shell" /> <img src="https://img.shields.io/badge/Streamlit-123D2B?style=flat-square&amp;logo=streamlit&amp;logoColor=A7F3D0" alt="Streamlit" /> <img src="https://img.shields.io/badge/Vite-123D2B?style=flat-square&amp;logo=vite&amp;logoColor=A7F3D0" alt="Vite" /></p><p align="center"><sub>Automatically refreshed every six hours. Language detection is based on GitHub metadata; additional tools are inferred from tracked dependency manifests, not proficiency.</sub></p>
 <!-- AUTO:ENGINEERING_TOOLKIT:END -->
 
 ## GITHUB ACTIVITY
