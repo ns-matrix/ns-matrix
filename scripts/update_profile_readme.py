@@ -51,15 +51,43 @@ def parsed_date(value):
 
 
 def repo_activity_date(repo):
-    # The GitHub API sorts repos by updated; prefer a real push where available.
+    # GitHub pushed_at is used to avoid modified metadata distorting recent work.
     return repo.get("pushed_at") or repo.get("created_at") or repo.get("updated_at") or ""
 
 
-def recent_repositories(repos):
-    """Most recently pushed repositories, excluding forks and archived repositories."""
-    recent = sorted(repos, key=repo_activity_date, reverse=True)[:8]
-    return ""
+def repo_icon(repo):
+    """Prefer a project's own logo when available; otherwise use a shared pixel mark."""
+    name = repo.get("name", "")
+    branch = repo.get("default_branch") or "main"
+    if name == "nx-tools":
+        return f"https://raw.githubusercontent.com/{OWNER}/nx-tools/{branch}/assets/nx-pixel.svg"
+    return f"https://raw.githubusercontent.com/{OWNER}/{OWNER}/main/assets/nx-pixel.svg"
 
+
+def recent_repositories(repos):
+    """The latest five distinct, eligible public repositories sorted by push activity."""
+    selection = sorted(repos, key=repo_activity_date, reverse=True)[:5]
+    if not selection:
+        return "_No eligible public repositories were returned by GitHub._"
+    entries = []
+    for repo in selection:
+        name = repo.get("name", "Repository")
+        url = repo.get("html_url") or f"https://github.com/{OWNER}/{name}"
+        desc = str(repo.get("description") or "Explore the source code and recent updates.")
+        desc = re.sub(r"\s+", " ", desc).strip()[:180]
+        language = repo.get("language") or "Code"
+        last = parsed_date(repo_activity_date(repo))
+        img = repo_icon(repo)
+        entries.append(
+            '<tr>'
+            f'<td width="66" valign="middle"><a href="{html.escape(url, quote=True)}"><img src="{html.escape(img, quote=True)}" width="44" height="44" alt="{html.escape(name, quote=True)} icon" /></a></td>'
+            '<td valign="middle">'
+            f'<b><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></b><br/>'
+            f'<sub>{html.escape(desc)}</sub><br/>'
+            f'<sub>{html.escape(language)} &nbsp; · &nbsp; Last push {last}</sub>'
+            '</td></tr>'
+        )
+    return '<table width="100%">' + "\n".join(entries) + '</table>'
 
 def repo_readme_details(repo):
     """Extract a short summary and feature bullets from the repository's README."""
@@ -174,8 +202,7 @@ def get_latest_activity_project(repos):
         )
 
     logo_url = (
-        "https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/"
-        "assets/nx-matrix-logo.svg"
+        repo_icon(latest)
     )
     return "\n".join([
         '<table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#101B29">',
@@ -270,7 +297,7 @@ def tech_hub(repos):
     with open("assets/tech-hub-pie.svg", "wb") as file:
         file.write(svg_bytes)
 
-    return "\\n".join([
+    return "\n".join([
         '<div align="center">',
         '<img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />',
         '</div>',
@@ -292,6 +319,7 @@ def main():
         readme = file.read()
 
     readme = replace_section(readme, "LATEST_PROJECT", get_latest_activity_project(repos))
+    readme = replace_section(readme, "RECENT_REPOS", recent_repositories(repos))
     readme = replace_section(readme, "TECH_HUB", tech_hub(repos))
 
     with open(README, "w", encoding="utf-8", newline="\n") as file:

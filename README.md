@@ -7,6 +7,8 @@ Palette: Deep Forest #071B14 · Terminal Green #0D281C · Emerald #1F8A5B · Min
 
 <div align="center">
 
+<img src="assets/nx-pixel.svg" width="104" height="104" alt="NX Matrix pixel logo"/>
+
 # NX MATRIX
 
 ### SOFTWARE ENGINEERING · AI SYSTEMS · AUTOMATION
@@ -68,12 +70,22 @@ The newest eligible public repository, selected automatically from GitHub metada
 </table>
 <!-- AUTO:LATEST_PROJECT:END -->
 
+## LATEST REPOSITORIES · AUTO-REFRESHED
+
+Automatically displays the five most recently pushed eligible public repositories. Refreshed every six hours by GitHub Actions; the source icons and timestamps are linked to their repositories.
+
+<!-- AUTO:RECENT_REPOS:START -->
+_Recent repositories appear after the next scheduled workflow run._
+<!-- AUTO:RECENT_REPOS:END -->
+
 ## TECH HUB · REPOSITORY LANGUAGE ANALYTICS
 
 This visual is generated from GitHub's language-byte statistics across public, non-fork, non-archived repositories. Percentages represent detected code volume — **not skill level or proficiency**.
 
 <!-- AUTO:TECH_HUB:START -->
-<div align="center">\n<img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />\n</div>
+<div align="center">
+<img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
+</div>
 <!-- AUTO:TECH_HUB:END -->
 
 ## ENGINEERING TOOLKIT
@@ -100,6 +112,8 @@ Technologies used or explored across projects. The analytics above are generated
 **Also exploring:** Pandas · NumPy · Streamlit · REST APIs · Power BI · local LLMs · MCP
 
 ## GITHUB ACTIVITY
+
+<p align="center"><img src="https://github.com/ns-matrix/ns-matrix/actions/workflows/profile-readme.yml/badge.svg" alt="Profile refresh workflow" /> &nbsp; <img src="https://img.shields.io/github/last-commit/ns-matrix/ns-matrix?style=flat-square" alt="Last profile update" /></p>
 
 Repository language activity based on GitHub commit data. This card is provided by GitHub Profile Summary Cards and may occasionally be unavailable.
 
