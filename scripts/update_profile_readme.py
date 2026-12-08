@@ -55,39 +55,99 @@ def repo_activity_date(repo):
     return repo.get("pushed_at") or repo.get("created_at") or repo.get("updated_at") or ""
 
 
-def repo_icon(repo):
-    """Prefer a project's own logo when available; otherwise use a shared pixel mark."""
-    name = repo.get("name", "")
+
+TREE_CACHE = {}
+LANGUAGE_CACHE = {}
+ICON_FALLBACK = f"https://raw.githubusercontent.com/{OWNER}/{OWNER}/main/assets/nx-pixel.svg"
+
+def repository_tree(repo):
+    """Read a repository's tracked file list once per refresh."""
+    name = repo.get("name") or ""
+    if name in TREE_CACHE:
+        return TREE_CACHE[name]
     branch = repo.get("default_branch") or "main"
-    if name == "nx-tools":
-        return f"https://raw.githubusercontent.com/{OWNER}/nx-tools/{branch}/assets/nx-pixel.svg"
-    return f"https://raw.githubusercontent.com/{OWNER}/{OWNER}/main/assets/nx-pixel.svg"
+    try:
+        from urllib.parse import quote
+        result = api_json(
+            f"{API}/repos/{OWNER}/{quote(name, safe='')}/git/trees/{quote(branch, safe='')}?recursive=1"
+        )
+        paths = [item["path"] for item in result.get("tree", []) if item.get("type") == "blob"]
+    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, KeyError, ValueError):
+        paths = []
+    TREE_CACHE[name] = paths
+    return paths
+
+
+def repo_icon(repo):
+    """Use a verified logo inside the repository; otherwise use the NX pixel logo."""
+    name = repo.get("name") or ""
+    branch = repo.get("default_branch") or "main"
+    paths = repository_tree(repo)
+    picks = []
+    for path in paths:
+        low = path.lower()
+        if not low.endswith((".svg", ".png", ".webp", ".jpg", ".jpeg")):
+            continue
+        if any(t in low for t in (
+            "node_modules/", ".github/", "reports/", "test/", "tests/",
+            "screenshots/", "examples/", "dist/", "build/", "coverage/",
+            "vendor/", "generated/", "sample/", "backup/"
+        )):
+            continue
+        leaf = low.rsplit("/", 1)[-1]
+        if not any(key in leaf for key in ("logo", "favicon", "app-icon", "app_icon", "brand", "icon")):
+            continue
+        score = 0
+        if low == "assets/nx-pixel.svg": score += 140
+        if low == "assets/logo.png": score += 130
+        if low in ("logo.svg", "logo.png", "favicon.svg", "favicon.png"): score += 120
+        if leaf.startswith("logo"): score += 70
+        if "favicon" in leaf: score += 60
+        if "logo-light" in leaf: score += 32
+        if "logo-dark" in leaf: score += 20
+        if path.count("/") <= 2: score += 25
+        if low.startswith(("assets/", "public/", "images/", "static/")): score += 15
+        if low.endswith(".svg"): score += 7
+        if low.endswith(".png"): score += 6
+        if low.endswith(".webp"): score += 4
+        picks.append((score, path))
+    if not picks:
+        return ICON_FALLBACK
+    from urllib.parse import quote
+    path = sorted(picks, key=lambda item: (-item[0], len(item[1]), item[1]))[0][1]
+    return f"https://raw.githubusercontent.com/{OWNER}/{quote(name, safe='')}/{quote(branch, safe='')}/{quote(path, safe='/')}"
 
 
 def recent_repositories(repos):
-    """The latest five distinct, eligible public repositories sorted by push activity."""
-    selection = sorted(repos, key=repo_activity_date, reverse=True)[:5]
-    if not selection:
-        return "_No eligible public repositories were returned by GitHub._"
-    entries = []
-    for repo in selection:
-        name = repo.get("name", "Repository")
+    """Centered cards for five most recently pushed public non-fork repositories."""
+    selected = sorted(repos, key=repo_activity_date, reverse=True)[:5]
+    if not selected:
+        return '<p align="center">No eligible repositories found.</p>'
+    rows = []
+    for repo in selected:
+        name = str(repo.get("name") or "Repository")
         url = repo.get("html_url") or f"https://github.com/{OWNER}/{name}"
-        desc = str(repo.get("description") or "Explore the source code and recent updates.")
-        desc = re.sub(r"\s+", " ", desc).strip()[:180]
-        language = repo.get("language") or "Code"
+        desc = re.sub(r"\s+", " ", str(repo.get("description") or "Browse the source code and updates.")).strip()[:125]
+        language = str(repo.get("language") or "Code")
         last = parsed_date(repo_activity_date(repo))
-        img = repo_icon(repo)
-        entries.append(
+        icon = repo_icon(repo)
+        rows.append(
             '<tr>'
-            f'<td width="66" valign="middle"><a href="{html.escape(url, quote=True)}"><img src="{html.escape(img, quote=True)}" width="44" height="44" alt="{html.escape(name, quote=True)} icon" /></a></td>'
-            '<td valign="middle">'
+            '<td align="center" valign="middle" width="85">'
+            f'<a href="{html.escape(url, quote=True)}"><img src="{html.escape(icon, quote=True)}" width="54" height="54" alt="{html.escape(name, quote=True)} logo"/></a>'
+            '</td><td align="left" valign="middle">'
             f'<b><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></b><br/>'
             f'<sub>{html.escape(desc)}</sub><br/>'
-            f'<sub>{html.escape(language)} &nbsp; · &nbsp; Last push {last}</sub>'
+            f'<sub>{html.escape(language)} &nbsp;·&nbsp; Updated {last}</sub>'
             '</td></tr>'
         )
-    return '<table width="100%">' + "\n".join(entries) + '</table>'
+    return (
+        '<table align="center" width="85%" cellpadding="12" cellspacing="0">'
+        + "\n".join(rows)
+        + '</table>'
+    )
+
+
 
 def repo_readme_details(repo):
     """Extract a short summary and feature bullets from the repository's README."""
@@ -139,90 +199,46 @@ def repo_readme_details(repo):
 
 
 def get_latest_activity_project(repos):
-    """Feature the public repository with the most recent pushed commit."""
-    eligible = [
-        repo for repo in repos
-        if repo.get("name") != OWNER
-        and not repo.get("private", False)
-        and not repo.get("fork", False)
-        and not repo.get("archived", False)
-    ]
+    """Short centered repository promotion, refreshed from the latest pushed project."""
+    eligible = sorted(repos, key=repo_activity_date, reverse=True)
     if not eligible:
-        return "_No public repositories were returned by GitHub._"
-
-    # pushed_at tracks the latest push/commit; created_at must not determine the feature.
-    latest = max(eligible, key=repo_activity_date)
-    name = safe(latest.get("name"))
-    readme_summary, features = repo_readme_details(latest)
-    description = safe(
-        latest.get("description")
-        or readme_summary
-        or "Open the repository to explore its current code and implementation."
-    )
-    url = latest.get("html_url", f"https://github.com/{OWNER}/{latest['name']}")
-    language = safe(latest.get("language") or "Not detected")
-    created = parsed_date(latest.get("created_at"))
-    last_push = parsed_date(latest.get("pushed_at"))
-
+        return '<p align="center">No eligible public repositories found.</p>'
+    latest = eligible[0]
+    name = str(latest.get("name") or "Repository")
+    url = latest.get("html_url") or f"https://github.com/{OWNER}/{name}"
+    summary, _features = repo_readme_details(latest)
+    description = re.sub(
+        r"\s+", " ", str(latest.get("description") or summary or "Explore this project's source code, architecture and updates.")
+    ).strip()[:175]
+    language = str(latest.get("language") or "Code")
+    last_push = parsed_date(repo_activity_date(latest))
     commit_subject = ""
     commit_url = url
-    commit_date = last_push
     try:
-        commits = api_json(
-            f"{API}/repos/{OWNER}/{latest['name']}/commits?per_page=1"
-        )
+        commits = api_json(f"{API}/repos/{OWNER}/{name}/commits?per_page=1")
         if commits:
-            commit = commits[0]
-            commit_data = commit.get("commit", {})
-            commit_subject = safe(
-                (commit_data.get("message") or "").splitlines()[0]
-            )
-            commit_url = commit.get("html_url") or url
-            commit_date = parsed_date(
-                commit_data.get("committer", {}).get("date")
-                or commit_data.get("author", {}).get("date")
-                or latest.get("pushed_at")
-            )
-    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, IndexError, KeyError):
+            commit_subject = str((commits[0].get("commit", {}).get("message") or "").splitlines()[0])[:100]
+            commit_url = commits[0].get("html_url") or url
+    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, KeyError, IndexError):
         pass
-
-    feature_html = ""
-    if features:
-        feature_html = (
-            '<div align="center"><ul style="display:inline-block;text-align:left;">'
-            + "".join(f"<li>{html.escape(feature)}</li>" for feature in features)
-            + "</ul></div>"
-        )
-
-    commit_html = ""
-    if commit_subject:
-        commit_html = (
-            f'<p><b>LATEST COMMIT</b><br/>'
-            f'<a href="{commit_url}">{html.escape(commit_subject)}</a></p>'
-        )
-
-    logo_url = (
-        repo_icon(latest)
-    )
+    logo = repo_icon(latest)
+    commit = (
+        f'<p align="center"><sub>Latest commit: <a href="{html.escape(commit_url, quote=True)}">'
+        f'{html.escape(commit_subject)}</a></sub></p>'
+    ) if commit_subject else ""
     return "\n".join([
-        '<table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#101B29">',
-        '<tr><td bgcolor="#78E4DF" height="4"></td></tr>',
-        '<tr><td align="center" style="padding:26px 18px;">',
-        f'<a href="{url}"><img src="{logo_url}" width="112" alt="NX Matrix logo" /></a>',
-        '<p align="center"><sub>✦ &nbsp; NX MATRIX / FEATURED BUILD &nbsp; · &nbsp; LATEST COMMIT · PUBLIC REPOSITORY</sub></p>',
-        f'<h2 align="center"><a href="{url}">🚀 {html.escape(name)}</a></h2>',
+        '<table align="center" width="78%" border="0" cellpadding="14" cellspacing="0">',
+        '<tr><td align="center" bgcolor="#101B29">',
+        f'<a href="{html.escape(url, quote=True)}"><img src="{html.escape(logo, quote=True)}" width="82" height="82" alt="{html.escape(name, quote=True)} logo" /></a>',
+        '<p align="center"><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>',
+        f'<h3 align="center"><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></h3>',
         f'<p align="center">{html.escape(description)}</p>',
-        feature_html,
-        '<hr/>',
-        f'<p align="center"><b>LANGUAGE</b> &nbsp; {html.escape(language)}'
-        f' &nbsp;&nbsp; <b>CREATED</b> &nbsp; {created}'
-        f' &nbsp;&nbsp; <b>LAST COMMIT</b> &nbsp; {commit_date}</p>',
-        f'<div align="center">{commit_html}</div>' if commit_html else "",
-        f'<p align="center"><a href="{url}">VIEW PROJECT &nbsp; ↗</a></p>',
-        '</td></tr>',
-        '<tr><td bgcolor="#E65EAA" height="3"></td></tr>',
-        '</table>',
+        f'<p align="center"><sub>{html.escape(language)} &nbsp;·&nbsp; Last push {last_push}</sub></p>',
+        commit,
+        f'<p align="center"><a href="{html.escape(url, quote=True)}"><b>View repository</b></a></p>',
+        '</td></tr></table>',
     ])
+
 
 def make_pie_chart_svg(ranked, total_bytes):
     """Generate an SVG pie chart from live GitHub language-byte totals."""
@@ -274,12 +290,125 @@ def make_pie_chart_svg(ranked, total_bytes):
     return svg.encode("utf-8")
 
 
+
+DEFAULT_TOOLKIT = [
+    ("Python", "python"), ("JavaScript", "javascript"), ("TypeScript", "typescript"),
+    ("Java", "openjdk"), ("React", "react"), ("Node.js", "nodedotjs"),
+    ("FastAPI", "fastapi"), ("PostgreSQL", "postgresql"), ("Git", "git"),
+    ("Docker", "docker"), ("Ollama", "ollama"), ("Scikit-learn", "scikitlearn"),
+]
+LANGUAGE_TECH = {
+    "Python": ("Python", "python"), "JavaScript": ("JavaScript", "javascript"),
+    "TypeScript": ("TypeScript", "typescript"), "Java": ("Java", "openjdk"),
+    "C#": ("C#", "dotnet"), "C++": ("C++", "cplusplus"), "C": ("C", "c"),
+    "Go": ("Go", "go"), "Rust": ("Rust", "rust"), "Kotlin": ("Kotlin", "kotlin"),
+    "Swift": ("Swift", "swift"), "Dart": ("Dart", "dart"),
+    "PHP": ("PHP", "php"), "Ruby": ("Ruby", "ruby"),
+    "HTML": ("HTML", "html5"), "CSS": ("CSS", "css3"), "Shell": ("Shell", "gnubash"),
+    "Jupyter Notebook": ("Jupyter", "jupyter"),
+}
+PACKAGE_TECH = {
+    "react": ("React", "react"), "next": ("Next.js", "nextdotjs"),
+    "vite": ("Vite", "vite"), "vue": ("Vue", "vuedotjs"),
+    "@angular/core": ("Angular", "angular"), "express": ("Express", "express"),
+    "playwright": ("Playwright", "playwright"), "playwright-core": ("Playwright", "playwright"),
+    "fastapi": ("FastAPI", "fastapi"), "flask": ("Flask", "flask"),
+    "django": ("Django", "django"), "streamlit": ("Streamlit", "streamlit"),
+    "pandas": ("Pandas", "pandas"), "numpy": ("NumPy", "numpy"),
+    "scikit-learn": ("Scikit-learn", "scikitlearn"),
+    "torch": ("PyTorch", "pytorch"), "tensorflow": ("TensorFlow", "tensorflow"),
+    "qdrant-client": ("Qdrant", "qdrant"), "@supabase/supabase-js": ("Supabase", "supabase"),
+    "supabase": ("Supabase", "supabase"), "prisma": ("Prisma", "prisma"),
+    "postgres": ("PostgreSQL", "postgresql"), "psycopg2": ("PostgreSQL", "postgresql"),
+    "ollama": ("Ollama", "ollama"),
+}
+
+
+def manifest_packages(repo, path):
+    """Read dependency names from tracked public manifests, never arbitrary README claims."""
+    import base64
+    from urllib.parse import quote
+    name = repo.get("name", "")
+    branch = repo.get("default_branch") or "main"
+    try:
+        result = api_json(
+            f"{API}/repos/{OWNER}/{quote(name, safe='')}/contents/"
+            f"{quote(path, safe='/')}?ref={quote(branch, safe='')}"
+        )
+        if result.get("encoding") != "base64":
+            return set()
+        raw = base64.b64decode(result["content"]).decode("utf-8", errors="replace")
+        if path.lower().endswith("package.json"):
+            obj = json.loads(raw)
+            return set(obj.get("dependencies", {})) | set(obj.get("devDependencies", {}))
+        if path.lower().endswith("pyproject.toml"):
+            return {
+                name for name in PACKAGE_TECH
+                if re.search(r"(?im)(?<![\w.-])" + re.escape(name) + r"(?=\s*[=<>~;\"'\]])", raw)
+            }
+        return {
+            line.split(";", 1)[0].split("[", 1)[0].split("=", 1)[0].split("<", 1)[0].split(">", 1)[0].strip().lower().replace("_", "-")
+            for line in raw.splitlines() if line.strip() and not line.lstrip().startswith(("#", "-", "git+"))
+        }
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ValueError, KeyError, TypeError):
+        return set()
+
+
+def engineering_toolkit(repos):
+    """Keep curated core badges and add newly detected repo languages/dependencies."""
+    known = {name: logo for name, logo in DEFAULT_TOOLKIT}
+    detected = {}
+    for repo in repos:
+        for language in LANGUAGE_CACHE.get(repo.get("name", ""), {}):
+            if language in LANGUAGE_TECH:
+                label, logo = LANGUAGE_TECH[language]
+                detected[label] = logo
+    # Inspect the most active public repositories for additional frameworks.
+    for repo in sorted(repos, key=repo_activity_date, reverse=True)[:15]:
+        paths = repository_tree(repo)
+        manifest_names = [
+            path for path in paths
+            if path.rsplit("/", 1)[-1].lower() in ("package.json", "requirements.txt", "pyproject.toml")
+            and path.count("/") <= 2
+            and not any(part in path.lower() for part in ("node_modules/", "dist/", "test/", "examples/"))
+        ][:3]
+        if any(path.lower().split("/")[-1] in ("dockerfile", "docker-compose.yml", "compose.yml") for path in paths):
+            detected["Docker"] = "docker"
+        for path in manifest_names:
+            for package in manifest_packages(repo, path):
+                item = PACKAGE_TECH.get(package.lower().replace("_", "-"))
+                if item:
+                    label, logo = item
+                    detected[label] = logo
+    def badge(label, logo):
+        from urllib.parse import quote
+        return (
+            f'<img src="https://img.shields.io/badge/{quote(label, safe="")}-123D2B?'
+            f'style=flat-square&amp;logo={quote(logo, safe="")}&amp;logoColor=A7F3D0" '
+            f'alt="{html.escape(label, quote=True)}" />'
+        )
+    base = " ".join(badge(k, v) for k, v in DEFAULT_TOOLKIT)
+    new = {k: v for k, v in detected.items() if k not in known}
+    extra = (
+        '<p align="center"><sub>Also detected in public repositories</sub></p>\n'
+        '<p align="center">' + " ".join(badge(k, v) for k, v in sorted(new.items())) + '</p>'
+    ) if new else ""
+    return (
+        '<p align="center"><sub>Core toolkit · curated baseline</sub></p>\n'
+        '<p align="center">' + base + '</p>\n' + extra
+        + '<p align="center"><sub>Automatically refreshed every six hours. '
+        'Language detection is based on GitHub metadata; additional tools are '
+        'inferred from tracked dependency manifests, not proficiency.</sub></p>'
+    )
+
+
 def tech_hub(repos):
     totals = {}
     language_repos = {}
     for repo in repos:
         try:
             languages = api_json(repo["languages_url"])
+            LANGUAGE_CACHE[repo.get("name", "")] = languages
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError):
             continue
         for language, byte_count in languages.items():
@@ -321,6 +450,7 @@ def main():
     readme = replace_section(readme, "LATEST_PROJECT", get_latest_activity_project(repos))
     readme = replace_section(readme, "RECENT_REPOS", recent_repositories(repos))
     readme = replace_section(readme, "TECH_HUB", tech_hub(repos))
+    readme = replace_section(readme, "ENGINEERING_TOOLKIT", engineering_toolkit(repos))
 
     with open(README, "w", encoding="utf-8", newline="\n") as file:
         file.write(readme)

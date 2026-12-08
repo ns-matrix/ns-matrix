@@ -48,9 +48,9 @@ This GitHub profile is the technical home of NX Matrix: source code, engineering
 - **Automation infrastructure:** browser control, extensions, MCP services, reusable skills, and execution verification.
 - **Data science:** Python-based analysis, machine learning, data processing, and visualisation.
 
-## FEATURED PROJECT
+<h2 align="center">FEATURED PROJECT</h2>
 
-The newest eligible public repository, selected automatically from GitHub metadata.
+<p align="center"><sub>Latest public build · updated automatically from GitHub</sub></p>
 
 <!-- AUTO:LATEST_PROJECT:START -->
 <table width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#101B29">
@@ -70,9 +70,9 @@ The newest eligible public repository, selected automatically from GitHub metada
 </table>
 <!-- AUTO:LATEST_PROJECT:END -->
 
-## LATEST REPOSITORIES · AUTO-REFRESHED
+<h2 align="center">LATEST REPOSITORIES · AUTO-REFRESHED</h2>
 
-Automatically displays the five most recently pushed eligible public repositories. Refreshed every six hours by GitHub Actions; the source icons and timestamps are linked to their repositories.
+<p align="center"><sub>Five recently pushed public repositories · refreshed every six hours. Each card links to its source repository and uses its own tracked logo when available.</sub></p>
 
 <!-- AUTO:RECENT_REPOS:START -->
 <table width="100%"><tr><td width="66" valign="middle"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-pixel.svg" width="44" height="44" alt="nx-tools icon" /></a></td><td valign="middle"><b><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></b><br/><sub>Explore the source code and recent updates.</sub><br/><sub>HTML &nbsp; · &nbsp; Last push 2026-12-08</sub></td></tr>
@@ -92,28 +92,13 @@ This visual is generated from GitHub's language-byte statistics across public, n
 </div>
 <!-- AUTO:TECH_HUB:END -->
 
-## ENGINEERING TOOLKIT
+<h2 align="center">ENGINEERING TOOLKIT</h2>
 
-Technologies used or explored across projects. The analytics above are generated from repository data; these badges are a concise overview of my current engineering toolkit.
+<p align="center">A curated baseline plus technologies detected from current public repositories. New languages and supported dependency frameworks appear automatically in the scheduled refresh.</p>
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-123D2B?style=flat-square&logo=python&logoColor=A7F3D0)
-![JavaScript](https://img.shields.io/badge/JavaScript-123D2B?style=flat-square&logo=javascript&logoColor=4ADE80)
-![TypeScript](https://img.shields.io/badge/TypeScript-123D2B?style=flat-square&logo=typescript&logoColor=A7F3D0)
-![Java](https://img.shields.io/badge/Java-123D2B?style=flat-square&logo=openjdk&logoColor=4ADE80)
-![React](https://img.shields.io/badge/React-123D2B?style=flat-square&logo=react&logoColor=A7F3D0)
-![Node.js](https://img.shields.io/badge/Node.js-123D2B?style=flat-square&logo=nodedotjs&logoColor=4ADE80)
-![FastAPI](https://img.shields.io/badge/FastAPI-123D2B?style=flat-square&logo=fastapi&logoColor=A7F3D0)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-123D2B?style=flat-square&logo=postgresql&logoColor=4ADE80)
-![Git](https://img.shields.io/badge/Git-123D2B?style=flat-square&logo=git&logoColor=A7F3D0)
-![Docker](https://img.shields.io/badge/Docker-123D2B?style=flat-square&logo=docker&logoColor=4ADE80)
-![Ollama](https://img.shields.io/badge/Ollama-123D2B?style=flat-square&logo=ollama&logoColor=A7F3D0)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-123D2B?style=flat-square&logo=scikitlearn&logoColor=4ADE80)
-
-</div>
-
-**Also exploring:** Pandas · NumPy · Streamlit · REST APIs · Power BI · local LLMs · MCP
+<!-- AUTO:ENGINEERING_TOOLKIT:START -->
+<p align="center"><sub>Automatically generated toolkit appears after the refresh workflow.</sub></p>
+<!-- AUTO:ENGINEERING_TOOLKIT:END -->
 
 ## GITHUB ACTIVITY
 
