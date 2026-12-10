@@ -55,13 +55,13 @@ This GitHub profile is the technical home of NX Matrix: source code, engineering
 <!-- AUTO:LATEST_PROJECT:START -->
 <table align="center" width="100%">
 <tr><td align="center">
-<a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/karmafireprotection_Backup/main/assets/logo.png" width="104" alt="karmafireprotection_Backup logo" /></a>
+<a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="104" alt="nx-agent-studio logo" /></a>
 <p align="center"><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>
-<h2 align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup">karmafireprotection_Backup</a></h2>
-<p align="center">Responsive public website · Admin portal · Review automation</p>
-<p align="center"><sub>HTML &nbsp;·&nbsp; Last push 2026-12-09</sub></p>
-<p align="center"><sub>Latest commit: <a href="https://github.com/ns-matrix/karmafireprotection_Backup/commit/3666fa6ea183ba4b0957a1c53f50e34c5e6b889f">Match homepage feedback section to Projects page and retain native swipe autoplay</a></sub></p>
-<p align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><b>View repository</b></a></p>
+<h2 align="center"><a href="https://github.com/ns-matrix/nx-agent-studio">nx-agent-studio</a></h2>
+<p align="center">A **local-first multi-agent orchestration dashboard** for Windows and Python. Create AI agent passports with names, roles, ages, interests, personal knowledge, and working sty</p>
+<p align="center"><sub>HTML &nbsp;·&nbsp; Last push 2026-12-10</sub></p>
+<p align="center"><sub>Latest commit: <a href="https://github.com/ns-matrix/nx-agent-studio/commit/2cf47e4fec4f7f80ba033f43c0b20d9743efdef2">Merge pull request #2 from ns-matrix/feat/agent-studio-mvp</a></sub></p>
+<p align="center"><a href="https://github.com/ns-matrix/nx-agent-studio"><b>View repository</b></a></p>
 </td></tr></table>
 <!-- AUTO:LATEST_PROJECT:END -->
 
@@ -70,11 +70,11 @@ This GitHub profile is the technical home of NX Matrix: source code, engineering
 <p align="center"><sub>Five recently pushed public repositories · refreshed every six hours. Each card links to its source repository and uses its own tracked logo when available.</sub></p>
 
 <!-- AUTO:RECENT_REPOS:START -->
-<table align="center" width="100%"><tr><td align="center" valign="middle" width="100"><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/karmafireprotection_Backup/main/assets/logo.png" width="64" alt="karmafireprotection_Backup logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/karmafireprotection_Backup">karmafireprotection_Backup</a></b><br/><sub>Browse the source code and updates.</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-09</sub></td></tr>
+<table align="center" width="100%"><tr><td align="center" valign="middle" width="100"><a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="nx-agent-studio logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/nx-agent-studio">nx-agent-studio</a></b><br/><sub>Browse the source code and updates.</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-10</sub></td></tr>
+<tr><td align="center" valign="middle" width="100"><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/karmafireprotection_Backup/main/assets/logo.png" width="64" alt="karmafireprotection_Backup logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/karmafireprotection_Backup">karmafireprotection_Backup</a></b><br/><sub>Browse the source code and updates.</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-10</sub></td></tr>
 <tr><td align="center" valign="middle" width="100"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-pixel.svg" width="64" alt="nx-tools logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></b><br/><sub>Browse the source code and updates.</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-09</sub></td></tr>
 <tr><td align="center" valign="middle" width="100"><a href="https://github.com/ns-matrix/karma-fire-protection"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection/main/assets/logos/logo%20fevicon.png" width="64" alt="karma-fire-protection logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/karma-fire-protection">karma-fire-protection</a></b><br/><sub>Website</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr>
-<tr><td align="center" valign="middle" width="100"><a href="https://github.com/ns-matrix/karma-fire-protection0"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection0/main/assets/logos/logo-light.webp" width="64" alt="karma-fire-protection0 logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/karma-fire-protection0">karma-fire-protection0</a></b><br/><sub>Backup</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr>
-<tr><td align="center" valign="middle" width="100"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="64" alt="AutoTest logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></b><br/><sub>Browse the source code and updates.</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr></table>
+<tr><td align="center" valign="middle" width="100"><a href="https://github.com/ns-matrix/karma-fire-protection0"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection0/main/assets/logos/logo-light.webp" width="64" alt="karma-fire-protection0 logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/karma-fire-protection0">karma-fire-protection0</a></b><br/><sub>Backup</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr></table>
 <!-- AUTO:RECENT_REPOS:END -->
 
 ## TECH HUB · REPOSITORY LANGUAGE ANALYTICS
