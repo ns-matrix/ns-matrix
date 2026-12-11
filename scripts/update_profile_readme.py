@@ -78,14 +78,42 @@ def repository_tree(repo):
     return paths
 
 
+README_CACHE = {}
+
+def read_repo_readme(repo):
+    from urllib.parse import quote
+    name = repo.get("name", "")
+    if name not in README_CACHE:
+        try:
+            import base64
+            data = api_json(f"{API}/repos/{OWNER}/{quote(name, safe='')}/readme")
+            README_CACHE[name] = (base64.b64decode(data["content"]).decode("utf-8", errors="replace"), data.get("path", "README.md"))
+        except (OSError, ValueError, KeyError):
+            README_CACHE[name] = ("", "README.md")
+    return README_CACHE[name]
+
+
 def repo_icon(repo):
     """Use a verified logo inside the repository; otherwise use the NX pixel logo."""
     name = repo.get("name") or ""
     branch = repo.get("default_branch") or "main"
     paths = repository_tree(repo)
-    if "assets/nx-pixel.svg" in paths:
-        from urllib.parse import quote
-        return f"https://raw.githubusercontent.com/{OWNER}/{quote(name, safe='')}/{quote(branch, safe='')}/assets/nx-pixel.svg"
+    from urllib.parse import quote, unquote, urlsplit
+    import posixpath
+    content, readme_path = read_repo_readme(repo)
+    candidates = re.findall(r'<img\b[^>]*\bsrc=["\']([^"\']+)["\']', content, re.I)
+    candidates += re.findall(r'!\[[^\]]*\]\(([^\s)]+)\)', content)
+    for candidate in candidates:
+        parsed = urlsplit(html.unescape(candidate))
+        if parsed.scheme or parsed.netloc:
+            prefix = f"/{OWNER}/{name}/{branch}/"
+            if parsed.netloc != "raw.githubusercontent.com" or not parsed.path.startswith(prefix):
+                continue
+            path = unquote(parsed.path[len(prefix):])
+        else:
+            path = posixpath.normpath(posixpath.join(posixpath.dirname(readme_path), unquote(parsed.path)))
+        if path in paths and path.lower().endswith((".png", ".svg", ".webp", ".jpg", ".jpeg")) and any(k in path.lower().rsplit("/", 1)[-1] for k in ("logo", "brand", "icon", "pixel")):
+            return f"https://raw.githubusercontent.com/{OWNER}/{quote(name, safe='')}/{quote(branch, safe='')}/{quote(path, safe='/')}"
     picks = []
     for path in paths:
         low = path.lower()
@@ -101,7 +129,7 @@ def repo_icon(repo):
         if low != "assets/nx-pixel.svg" and not any(key in leaf for key in ("logo", "favicon", "fevicon", "app-icon", "app_icon", "brand", "icon")):
             continue
         score = 0
-        if low == "assets/nx-pixel.svg": score += 140
+        if low == "assets/nx-pixel.svg": score -= 100
         if low == "assets/logo.png": score += 130
         if low in ("logo.svg", "logo.png", "favicon.svg", "favicon.png"): score += 120
         if leaf.startswith("logo"): score += 70
@@ -130,7 +158,8 @@ def recent_repositories(repos):
     for repo in selected:
         name = str(repo.get("name") or "Repository")
         url = repo.get("html_url") or f"https://github.com/{OWNER}/{name}"
-        desc = re.sub(r"\s+", " ", str(repo.get("description") or "Browse the source code and updates.")).strip()[:125]
+        summary, _ = repo_readme_details(repo)
+        desc = re.sub(r"\s+", " ", str(summary or repo.get("description") or "Browse the source code and updates.")).strip()[:125]
         language = str(repo.get("language") or "Code")
         last = parsed_date(repo_activity_date(repo))
         icon = repo_icon(repo)
@@ -154,15 +183,14 @@ def recent_repositories(repos):
 
 def repo_readme_details(repo):
     """Extract a short summary and feature bullets from the repository's README."""
-    branch = repo.get("default_branch") or "main"
-    url = f"https://raw.githubusercontent.com/{OWNER}/{repo['name']}/{branch}/README.md"
-    try:
-        request = urllib.request.Request(url, headers=HEADERS)
-        with urllib.request.urlopen(request, timeout=20) as response:
-            content = response.read().decode("utf-8", errors="replace")
-    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError):
+    content, _ = read_repo_readme(repo)
+    if not content:
         return "", []
 
+    # Prefer a Markdown tagline, then HTML tagline or prose.
+    markdown_tagline = re.search(r"(?m)^\*\*([^*\n]{12,180})\*\*\s*$", content)
+    if markdown_tagline:
+        return markdown_tagline.group(1).strip(), []
     # Prefer a concise bold tagline or a short description paragraph.
     tagline = re.search(r"<strong>(.*?)</strong>", content, re.I | re.S)
     summary = ""
@@ -211,7 +239,7 @@ def get_latest_activity_project(repos):
     url = latest.get("html_url") or f"https://github.com/{OWNER}/{name}"
     summary, _features = repo_readme_details(latest)
     description = re.sub(
-        r"\s+", " ", str(latest.get("description") or summary or "Explore this project's source code, architecture and updates.")
+        r"\s+", " ", str(summary or latest.get("description") or "Explore this project's source code, architecture and updates.")
     ).strip()[:175]
     language = str(latest.get("language") or "Code")
     last_push = parsed_date(repo_activity_date(latest))
