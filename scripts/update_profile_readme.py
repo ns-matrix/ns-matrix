@@ -414,8 +414,8 @@ def engineering_toolkit(repos):
     def badge(label, logo):
         from urllib.parse import quote
         return (
-            f'<img src="https://img.shields.io/badge/{quote(label, safe="")}-123D2B?'
-            f'style=flat-square&amp;logo={quote(logo, safe="")}&amp;logoColor=A7F3D0" '
+            f'<img src="https://img.shields.io/badge/{quote(label, safe="")}-182534?'
+            f'style=flat-square&amp;logo={quote(logo, safe="")}&amp;logoColor=A9D9EC" '
             f'alt="{html.escape(label, quote=True)}" />'
         )
     base = " ".join(badge(k, v) for k, v in DEFAULT_TOOLKIT)
