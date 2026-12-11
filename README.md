@@ -1,22 +1,77 @@
-<!-- NX MATRIX V2 · Midnight blue / cyan / emerald · GitHub-compatible design -->
+<!-- NX MATRIX · GitHub-native profile · Inline HTML and Markdown, no CSS-based banner images -->
 <div align="center">
-<img src="assets/profile-hero-v2.svg" width="100%" alt="NX Matrix — Nitin Kumar Singh, Software Engineering, AI Systems and Automation"/>
-<p>Building practical software, intelligent agents and reliable execution workflows.</p>
-<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app"><img src="https://img.shields.io/badge/Portfolio-183e3b?style=for-the-badge&amp;logoColor=72d9c5" alt="Portfolio"/></a>
-<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app/projects-showcase"><img src="https://img.shields.io/badge/Projects%20Lab-173454?style=for-the-badge&amp;logoColor=72d9c5" alt="Projects Lab"/></a>
-<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://img.shields.io/badge/Source%20code-173454?style=for-the-badge&amp;logoColor=72d9c5" alt="Source code"/></a>
-<a href="https://www.linkedin.com/in/nitin-kumar-singh-339210262/"><img src="https://img.shields.io/badge/LinkedIn-173454?style=for-the-badge&amp;logoColor=72d9c5" alt="LinkedIn"/></a>
+
+<a href="https://github.com/ns-matrix"><img src="assets/nx-pixel.svg" alt="NX Matrix pixel logo" width="112" height="112"></a>
+
+# NX MATRIX
+
+### NITIN KUMAR SINGH
+
+**SOFTWARE ENGINEERING · AI SYSTEMS · AUTOMATION**
+
+<sub>Building practical software, intelligent systems and reliable execution workflows.</sub>
+
+<p><code>IDEAS → CODE → INTELLIGENCE → AUTOMATION → IMPACT</code></p>
+
+<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-183E3B?style=for-the-badge&logo=vercel&logoColor=72D9C5" alt="Portfolio"/></a>
+<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app/projects-showcase"><img src="https://img.shields.io/badge/PROJECTS_LAB-173454?style=for-the-badge&logo=github&logoColor=A9D9EC" alt="Projects Lab"/></a>
+<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://img.shields.io/badge/SOURCE_CODE-173454?style=for-the-badge&logo=github&logoColor=A9D9EC" alt="Source code"/></a>
+<a href="https://www.linkedin.com/in/nitin-kumar-singh-339210262/"><img src="https://img.shields.io/badge/LINKEDIN-173454?style=for-the-badge&logo=linkedin&logoColor=A9D9EC" alt="LinkedIn"/></a>
+
 </div>
+
+---
 
 ## 01 / Engineering profile
 
-Data Science, University of Mumbai (2026) · AI COE internship, National Stock Exchange of India. My work connects application development, local AI models, data intelligence and supervised automation.
+I'm a **Data Science graduate (University of Mumbai, 2026)** with internship experience on the **AI COE team at the National Stock Exchange of India (NSE)**.
 
-<img src="assets/profile-domains-v2.svg" width="100%" alt="Software engineering: applications and APIs; AI systems: LLMs and agents; Automation: Playwright and MCP; Data intelligence: Python and analytics"/>
+I build and test web applications, local AI systems, browser automation, agent workflows, and data-driven software. NX Matrix is where I turn ideas into maintainable, testable engineering projects.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### <code>01 · SOFTWARE</code>
+**Software Engineering**
+
+Web applications, APIs, integrations, debugging, databases and full-stack development.
+
+</td>
+<td width="50%" valign="top">
+
+### <code>02 · INTELLIGENCE</code>
+**AI Systems**
+
+Local LLMs, multi-agent architecture, model integrations and developer tools.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <code>03 · EXECUTION</code>
+**Automation**
+
+Playwright, browser control, MCP services, QA workflows and verification.
+
+</td>
+<td width="50%" valign="top">
+
+### <code>04 · ANALYTICS</code>
+**Data Intelligence**
+
+Python, data processing, machine learning, experiments and visualisation.
+
+</td>
+</tr>
+</table>
 
 ## 02 / Featured build
 
-<sub>Latest public build · automatically refreshed from GitHub</sub>
+<div align="center">
+<sub>✦ LATEST PUBLIC BUILD · READ FROM THE PROJECT REPOSITORY · AUTO-REFRESHED</sub>
+</div>
 
 <!-- AUTO:LATEST_PROJECT:START -->
 <table align="center" width="100%">
@@ -31,9 +86,9 @@ Data Science, University of Mumbai (2026) · AI COE internship, National Stock E
 </td></tr></table>
 <!-- AUTO:LATEST_PROJECT:END -->
 
-## Recent repositories
+### Recent repositories
 
-<sub>README descriptions · repository-specific logos · NX fallback · six-hour refresh</sub>
+<sub>Five recently pushed public repositories · README descriptions and repository logos with NX fallback · refreshed every six hours.</sub>
 
 <!-- AUTO:RECENT_REPOS:START -->
 <table align="center" width="100%"><tr><td align="center" valign="middle" width="100"><a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/nx-agent-studio/main/assets/nx-agents-logo.webp" width="64" alt="nx-agent-studio logo"/></a></td><td align="left" valign="middle"><b><a href="https://github.com/ns-matrix/nx-agent-studio">nx-agent-studio</a></b><br/><sub>Local-first multi-agent orchestration and synthetic QA workspace</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-11</sub></td></tr>
@@ -45,6 +100,8 @@ Data Science, University of Mumbai (2026) · AI COE internship, National Stock E
 
 ## 03 / Engineering toolkit
 
+<sub>Curated core tools and automatically detected public-repository technologies.</sub>
+
 <!-- AUTO:ENGINEERING_TOOLKIT:START -->
 <p align="center"><sub>Core toolkit · curated baseline</sub></p>
 <p align="center"><img src="https://img.shields.io/badge/Python-123D2B?style=flat-square&amp;logo=python&amp;logoColor=A7F3D0" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-123D2B?style=flat-square&amp;logo=javascript&amp;logoColor=A7F3D0" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-123D2B?style=flat-square&amp;logo=typescript&amp;logoColor=A7F3D0" alt="TypeScript" /> <img src="https://img.shields.io/badge/Java-123D2B?style=flat-square&amp;logo=openjdk&amp;logoColor=A7F3D0" alt="Java" /> <img src="https://img.shields.io/badge/React-123D2B?style=flat-square&amp;logo=react&amp;logoColor=A7F3D0" alt="React" /> <img src="https://img.shields.io/badge/Node.js-123D2B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=A7F3D0" alt="Node.js" /> <img src="https://img.shields.io/badge/FastAPI-123D2B?style=flat-square&amp;logo=fastapi&amp;logoColor=A7F3D0" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-123D2B?style=flat-square&amp;logo=postgresql&amp;logoColor=A7F3D0" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Git-123D2B?style=flat-square&amp;logo=git&amp;logoColor=A7F3D0" alt="Git" /> <img src="https://img.shields.io/badge/Docker-123D2B?style=flat-square&amp;logo=docker&amp;logoColor=A7F3D0" alt="Docker" /> <img src="https://img.shields.io/badge/Ollama-123D2B?style=flat-square&amp;logo=ollama&amp;logoColor=A7F3D0" alt="Ollama" /> <img src="https://img.shields.io/badge/Scikit-learn-123D2B?style=flat-square&amp;logo=scikitlearn&amp;logoColor=A7F3D0" alt="Scikit-learn" /></p>
@@ -54,7 +111,7 @@ Data Science, University of Mumbai (2026) · AI COE internship, National Stock E
 
 ## 04 / Engineering activity
 
-**Repository language distribution**
+**Repository language distribution** · Auto-generated from GitHub language bytes (not an assessment of skill proficiency).
 
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
@@ -62,23 +119,30 @@ Data Science, University of Mumbai (2026) · AI COE internship, National Stock E
 </div>
 <!-- AUTO:TECH_HUB:END -->
 
-<sub>Language bytes across public, non-fork, non-archived repositories; not a measure of proficiency.</sub>
-
 <div align="center">
-<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ns-matrix&amp;theme=github_dark" width="49%" alt="Languages by commit activity"/></a>
-<p><a href="https://github.com/ns-matrix/ns-matrix/actions/workflows/profile-readme.yml"><img src="https://github.com/ns-matrix/ns-matrix/actions/workflows/profile-readme.yml/badge.svg" alt="Profile refresh workflow"/></a> <img src="https://img.shields.io/github/last-commit/ns-matrix/ns-matrix?style=flat-square" alt="Last profile update"/></p>
+<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ns-matrix&theme=github_dark" width="49%" alt="Languages by commit activity"/></a>
+
+<a href="https://github.com/ns-matrix/ns-matrix/actions/workflows/profile-readme.yml"><img src="https://github.com/ns-matrix/ns-matrix/actions/workflows/profile-readme.yml/badge.svg" alt="Profile README auto-refresh"/></a>
+<img src="https://img.shields.io/github/last-commit/ns-matrix/ns-matrix?style=flat-square" alt="Last profile commit"/>
 </div>
 
 ## 05 / How I build
 
-`Understand → Build → Automate → Verify → Improve`
+<table>
+<tr><td align="center"><b>UNDERSTAND</b></td><td align="center"><b>BUILD</b></td><td align="center"><b>AUTOMATE</b></td><td align="center"><b>VERIFY</b></td><td align="center"><b>IMPROVE</b></td></tr>
+<tr><td align="center">Requirements</td><td align="center">Solutions</td><td align="center">Workflows</td><td align="center">Quality</td><td align="center">Learning</td></tr>
+</table>
 
-Focused changes, maintainable systems, clear permissions, observable execution and honest documentation.
+Focused changes, clear permissions, observable execution, real tests and documentation that makes limitations explicit.
 
 ---
 
 <div align="center">
-<strong>NX MATRIX</strong>
-<p><code>IDEAS · INTELLIGENCE · IMPACT</code></p>
-<sub>Applied intelligence. Practical automation.</sub>
+
+<img src="assets/nx-pixel.svg" width="42" alt="NX Matrix"/>
+
+**NX MATRIX · IDEAS | INTELLIGENCE | IMPACT**
+
+<sub>Applied intelligence · Practical automation</sub>
+
 </div>
