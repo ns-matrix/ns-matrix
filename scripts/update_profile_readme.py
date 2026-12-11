@@ -168,18 +168,18 @@ def recent_repositories(repos):
         icon = repo_icon(repo)
         rows.append(
             '<tr>'
-            '<td width="90" align="center" valign="middle">'
+            '<td width="100" align="center" valign="middle">'
             f'<a href="{html.escape(url, quote=True)}">'
             f'<img src="{html.escape(icon, quote=True)}" width="64" alt="{html.escape(name, quote=True)} logo"/></a>'
             '</td>'
-            '<td valign="middle">'
+            '<td valign="middle" align="center">'
             f'<strong><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></strong><br/>'
             f'{html.escape(description)}<br/>'
             f'<sub>{html.escape(language)} &nbsp;·&nbsp; Updated {updated}</sub>'
             '</td>'
             '</tr>'
         )
-    return '<table width="100%">\n' + "\n".join(rows) + '\n</table>'
+    return '<table align="center" width="92%">\n' + "\n".join(rows) + '\n</table>'
 
 
 def repo_readme_details(repo):
