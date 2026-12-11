@@ -57,25 +57,18 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 ## 02 / Featured build
 
-<div align="center">
-<sub>✦ LATEST PUBLIC BUILD · READ FROM THE PROJECT REPOSITORY · AUTO-REFRESHED</sub>
-</div>
+<div align="center"><sub>Latest public repository · refreshed automatically from its README and GitHub activity</sub></div>
 
 <!-- AUTO:LATEST_PROJECT:START -->
-<table width="100%">
-<tr>
-<td width="28%" valign="middle" align="center">
-<a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/nx-agent-studio/main/assets/nx-agents-logo.webp" width="132" alt="nx-agent-studio logo"/></a>
-</td>
-<td width="72%" valign="middle">
-<sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub><br/>
+<div align="center">
+<p><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>
+<a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/nx-agent-studio/main/assets/nx-agents-logo.webp" width="128" alt="nx-agent-studio logo"/></a>
 <h3><a href="https://github.com/ns-matrix/nx-agent-studio">nx-agent-studio</a></h3>
 <p>Local-first multi-agent orchestration and synthetic QA workspace</p>
-<sub>HTML &nbsp;·&nbsp; Last push 2026-12-11</sub>
-<br/><sub>Latest commit: <a href="https://github.com/ns-matrix/nx-agent-studio/commit/212296d6e659edc8eca35bcac137bf22dbe0a017">Update project title in README</a></sub>
+<p><sub>HTML &nbsp;·&nbsp; Last push 2026-12-11</sub></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/nx-agent-studio/commit/212296d6e659edc8eca35bcac137bf22dbe0a017">Update project title in README</a></sub></p>
 <p><a href="https://github.com/ns-matrix/nx-agent-studio"><strong>Explore project →</strong></a></p>
-</td>
-</tr></table>
+</div>
 <!-- AUTO:LATEST_PROJECT:END -->
 
 ### Recent repositories
@@ -83,9 +76,13 @@ I build and test web applications, local AI systems, browser automation, agent w
 <sub>Five recently pushed public repositories · README descriptions and repository logos with NX fallback · refreshed every six hours.</sub>
 
 <!-- AUTO:RECENT_REPOS:START -->
-<table width="100%"><tr><td width="50%" valign="top" align="center"><a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/nx-agent-studio/main/assets/nx-agents-logo.webp" width="76" height="76" alt="nx-agent-studio logo"/></a><br/><strong><a href="https://github.com/ns-matrix/nx-agent-studio">nx-agent-studio</a></strong><br/><sub>Local-first multi-agent orchestration and synthetic QA workspace</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-11</sub><br/><a href="https://github.com/ns-matrix/nx-agent-studio"><sub>Explore repository →</sub></a></td><td width="50%" valign="top" align="center"><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/karmafireprotection_Backup/main/assets/logo.png" width="76" height="76" alt="karmafireprotection_Backup logo"/></a><br/><strong><a href="https://github.com/ns-matrix/karmafireprotection_Backup">karmafireprotection_Backup</a></strong><br/><sub>Responsive public website · Admin portal · Review automation</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-10</sub><br/><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><sub>Explore repository →</sub></a></td></tr>
-<tr><td width="50%" valign="top" align="center"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-pixel.svg" width="76" height="76" alt="nx-tools logo"/></a><br/><strong><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></strong><br/><sub>Build once. Deploy automatically. Run anywhere.</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-09</sub><br/><a href="https://github.com/ns-matrix/nx-tools"><sub>Explore repository →</sub></a></td><td width="50%" valign="top" align="center"><a href="https://github.com/ns-matrix/karma-fire-protection"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection/main/assets/logos/logo-dark.webp" width="76" height="76" alt="karma-fire-protection logo"/></a><br/><strong><a href="https://github.com/ns-matrix/karma-fire-protection">karma-fire-protection</a></strong><br/><sub>Business website · Enquiry management · Telegram integration</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub><br/><a href="https://github.com/ns-matrix/karma-fire-protection"><sub>Explore repository →</sub></a></td></tr>
-<tr><td width="50%" valign="top" align="center"><a href="https://github.com/ns-matrix/karma-fire-protection0"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection0/main/assets/logos/logo-dark.webp" width="76" height="76" alt="karma-fire-protection0 logo"/></a><br/><strong><a href="https://github.com/ns-matrix/karma-fire-protection0">karma-fire-protection0</a></strong><br/><sub>Responsive website · Supabase CMS · Role-aware administration</sub><br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub><br/><a href="https://github.com/ns-matrix/karma-fire-protection0"><sub>Explore repository →</sub></a></td><td width="50%"></td></tr></table>
+<table width="100%">
+<tr><td width="90" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/nx-agent-studio/main/assets/nx-agents-logo.webp" width="64" alt="nx-agent-studio logo"/></a></td><td valign="middle"><strong><a href="https://github.com/ns-matrix/nx-agent-studio">nx-agent-studio</a></strong><br/>Local-first multi-agent orchestration and synthetic QA workspace<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-11</sub></td></tr>
+<tr><td width="90" align="center" valign="middle"><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/karmafireprotection_Backup/main/assets/logo.png" width="64" alt="karmafireprotection_Backup logo"/></a></td><td valign="middle"><strong><a href="https://github.com/ns-matrix/karmafireprotection_Backup">karmafireprotection_Backup</a></strong><br/>Responsive public website · Admin portal · Review automation<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-10</sub></td></tr>
+<tr><td width="90" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-pixel.svg" width="64" alt="nx-tools logo"/></a></td><td valign="middle"><strong><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></strong><br/>Build once. Deploy automatically. Run anywhere.<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-09</sub></td></tr>
+<tr><td width="90" align="center" valign="middle"><a href="https://github.com/ns-matrix/karma-fire-protection"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection/main/assets/logos/logo-dark.webp" width="64" alt="karma-fire-protection logo"/></a></td><td valign="middle"><strong><a href="https://github.com/ns-matrix/karma-fire-protection">karma-fire-protection</a></strong><br/>Business website · Enquiry management · Telegram integration<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr>
+<tr><td width="90" align="center" valign="middle"><a href="https://github.com/ns-matrix/karma-fire-protection0"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection0/main/assets/logos/logo-dark.webp" width="64" alt="karma-fire-protection0 logo"/></a></td><td valign="middle"><strong><a href="https://github.com/ns-matrix/karma-fire-protection0">karma-fire-protection0</a></strong><br/>Responsive website · Supabase CMS · Role-aware administration<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr>
+</table>
 <!-- AUTO:RECENT_REPOS:END -->
 
 ## 03 / Engineering toolkit
@@ -110,29 +107,25 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:TECH_HUB:END -->
 
 <div align="center">
-<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ns-matrix&theme=github_dark" width="49%" alt="Languages by commit activity"/></a>
-
 <a href="https://github.com/ns-matrix/ns-matrix/actions/workflows/profile-readme.yml"><img src="https://github.com/ns-matrix/ns-matrix/actions/workflows/profile-readme.yml/badge.svg" alt="Profile README auto-refresh"/></a>
 <img src="https://img.shields.io/github/last-commit/ns-matrix/ns-matrix?style=flat-square" alt="Last profile commit"/>
 </div>
 
 ## 05 / How I build
 
-<table>
-<tr><td align="center"><b>UNDERSTAND</b></td><td align="center"><b>BUILD</b></td><td align="center"><b>AUTOMATE</b></td><td align="center"><b>VERIFY</b></td><td align="center"><b>IMPROVE</b></td></tr>
+<table width="100%">
+<tr><th align="center">UNDERSTAND</th><th align="center">BUILD</th><th align="center">AUTOMATE</th><th align="center">VERIFY</th><th align="center">IMPROVE</th></tr>
 <tr><td align="center">Requirements</td><td align="center">Solutions</td><td align="center">Workflows</td><td align="center">Quality</td><td align="center">Learning</td></tr>
 </table>
 
-Focused changes, clear permissions, observable execution, real tests and documentation that makes limitations explicit.
+<p align="center"><sub>Focused changes · Clear permissions · Observable execution · Real tests · Honest documentation</sub></p>
 
 ---
 
 <div align="center">
-
-<img src="assets/nx-pixel.svg" width="42" alt="NX Matrix"/>
-
-**NX MATRIX · IDEAS | INTELLIGENCE | IMPACT**
-
-<sub>Applied intelligence · Practical automation</sub>
-
+<a href="https://github.com/ns-matrix"><img src="assets/nx-pixel.svg" width="64" alt="NX Matrix logo"/></a>
+<h3>NX MATRIX</h3>
+<p><strong>IDEAS · INTELLIGENCE · IMPACT</strong></p>
+<p>Applied intelligence · Practical automation</p>
+<p><a href="https://github.com/ns-matrix?tab=repositories">Repositories</a> · <a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/nitin-kumar-singh-339210262/">LinkedIn</a></p>
 </div>

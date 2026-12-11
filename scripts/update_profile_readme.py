@@ -150,33 +150,36 @@ def repo_icon(repo):
 
 
 def recent_repositories(repos):
-    """GitHub-renderable two-column project cards with README-derived descriptions."""
+    """Compact vertical list of five recently pushed public repositories."""
     selected = sorted(repos, key=repo_activity_date, reverse=True)[:5]
     if not selected:
         return '<p align="center">No eligible repositories found.</p>'
-    cards = []
+    rows = []
     for repo in selected:
         name = str(repo.get("name") or "Repository")
         url = repo.get("html_url") or f"https://github.com/{OWNER}/{name}"
         summary, _ = repo_readme_details(repo)
-        desc = re.sub(r"\s+", " ", str(summary or repo.get("description") or "Explore source code and documentation.")).strip()[:140]
+        description = re.sub(
+            r"\s+", " ",
+            str(summary or repo.get("description") or "Explore source code and project documentation.")
+        ).strip()[:155]
         language = str(repo.get("language") or "Code")
+        updated = parsed_date(repo_activity_date(repo))
         icon = repo_icon(repo)
-        last = parsed_date(repo_activity_date(repo))
-        cards.append(
-            '<td width="50%" valign="top" align="center">'
-            f'<a href="{html.escape(url, quote=True)}"><img src="{html.escape(icon, quote=True)}" width="76" height="76" alt="{html.escape(name, quote=True)} logo"/></a><br/>'
-            f'<strong><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></strong><br/>'
-            f'<sub>{html.escape(desc)}</sub><br/>'
-            f'<sub>{html.escape(language)} &nbsp;·&nbsp; Updated {last}</sub><br/>'
-            f'<a href="{html.escape(url, quote=True)}"><sub>Explore repository →</sub></a>'
+        rows.append(
+            '<tr>'
+            '<td width="90" align="center" valign="middle">'
+            f'<a href="{html.escape(url, quote=True)}">'
+            f'<img src="{html.escape(icon, quote=True)}" width="64" alt="{html.escape(name, quote=True)} logo"/></a>'
             '</td>'
+            '<td valign="middle">'
+            f'<strong><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></strong><br/>'
+            f'{html.escape(description)}<br/>'
+            f'<sub>{html.escape(language)} &nbsp;·&nbsp; Updated {updated}</sub>'
+            '</td>'
+            '</tr>'
         )
-    rows = []
-    for i in range(0, len(cards), 2):
-        second = cards[i + 1] if i + 1 < len(cards) else '<td width="50%"></td>'
-        rows.append('<tr>' + cards[i] + second + '</tr>')
-    return '<table width="100%">' + "\n".join(rows) + '</table>'
+    return '<table width="100%">\n' + "\n".join(rows) + '\n</table>'
 
 
 def repo_readme_details(repo):
@@ -228,7 +231,7 @@ def repo_readme_details(repo):
 
 
 def get_latest_activity_project(repos):
-    """Large, readable two-column feature card; content and logo sourced from its repository."""
+    """Centered project promotion sourced from the newest pushed public repository."""
     eligible = sorted(repos, key=repo_activity_date, reverse=True)
     if not eligible:
         return '<p align="center">No eligible public repositories found.</p>'
@@ -237,38 +240,35 @@ def get_latest_activity_project(repos):
     url = latest.get("html_url") or f"https://github.com/{OWNER}/{name}"
     summary, _features = repo_readme_details(latest)
     description = re.sub(
-        r"\s+", " ", str(summary or latest.get("description") or "Explore source code, architecture and updates.")
-    ).strip()[:200]
+        r"\s+", " ",
+        str(summary or latest.get("description") or "Explore the project's source code and updates.")
+    ).strip()[:220]
     language = str(latest.get("language") or "Code")
-    last_push = parsed_date(repo_activity_date(latest))
+    updated = parsed_date(repo_activity_date(latest))
     logo = repo_icon(latest)
-    commit_subject = ""
-    commit_url = url
+    commit_html = ""
     try:
         commits = api_json(f"{API}/repos/{OWNER}/{name}/commits?per_page=1")
         if commits:
-            commit_subject = str((commits[0].get("commit", {}).get("message") or "").splitlines()[0])[:95]
+            subject = str((commits[0].get("commit", {}).get("message") or "").splitlines()[0])[:90]
             commit_url = commits[0].get("html_url") or url
+            commit_html = (
+                f'<p><sub>Latest commit: <a href="{html.escape(commit_url, quote=True)}">'
+                f'{html.escape(subject)}</a></sub></p>'
+            )
     except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, KeyError, IndexError):
         pass
-    commit_html = (
-        f'<br/><sub>Latest commit: <a href="{html.escape(commit_url, quote=True)}">{html.escape(commit_subject)}</a></sub>'
-    ) if commit_subject else ""
     return "\n".join([
-        '<table width="100%">',
-        '<tr>',
-        '<td width="28%" valign="middle" align="center">',
-        f'<a href="{html.escape(url, quote=True)}"><img src="{html.escape(logo, quote=True)}" width="132" alt="{html.escape(name, quote=True)} logo"/></a>',
-        '</td>',
-        '<td width="72%" valign="middle">',
-        '<sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub><br/>',
+        '<div align="center">',
+        '<p><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>',
+        f'<a href="{html.escape(url, quote=True)}">'
+        f'<img src="{html.escape(logo, quote=True)}" width="128" alt="{html.escape(name, quote=True)} logo"/></a>',
         f'<h3><a href="{html.escape(url, quote=True)}">{html.escape(name)}</a></h3>',
         f'<p>{html.escape(description)}</p>',
-        f'<sub>{html.escape(language)} &nbsp;·&nbsp; Last push {last_push}</sub>',
+        f'<p><sub>{html.escape(language)} &nbsp;·&nbsp; Last push {updated}</sub></p>',
         commit_html,
         f'<p><a href="{html.escape(url, quote=True)}"><strong>Explore project →</strong></a></p>',
-        '</td>',
-        '</tr></table>',
+        '</div>',
     ])
 
 
