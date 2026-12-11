@@ -109,19 +109,48 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 ## How I Build
 
+<div align="center">
+
+**FROM AN IDEA TO A VERIFIED BUILD**
+
+<sub>Thoughtful engineering · Responsible automation · Continuous improvement</sub>
+
+</div>
+
 <table width="100%">
-<tr><th align="center">UNDERSTAND</th><th align="center">BUILD</th><th align="center">AUTOMATE</th><th align="center">VERIFY</th><th align="center">IMPROVE</th></tr>
-<tr><td align="center">Requirements</td><td align="center">Solutions</td><td align="center">Workflows</td><td align="center">Quality</td><td align="center">Learning</td></tr>
+<tr>
+<td width="20%" align="center" valign="top"><strong>🔍 DISCOVER</strong><br/><sub>Understand the problem, goals and constraints.</sub></td>
+<td width="20%" align="center" valign="top"><strong>💻 DEVELOP</strong><br/><sub>Design and implement maintainable solutions.</sub></td>
+<td width="20%" align="center" valign="top"><strong>⚡ AUTOMATE</strong><br/><sub>Connect systems and streamline repeatable work.</sub></td>
+<td width="20%" align="center" valign="top"><strong>🛡️ VALIDATE</strong><br/><sub>Test behaviour, reliability and security boundaries.</sub></td>
+<td width="20%" align="center" valign="top"><strong>🚀 EVOLVE</strong><br/><sub>Measure outcomes, learn and improve.</sub></td>
+</tr>
 </table>
 
-<p align="center"><sub>Focused changes · Clear permissions · Observable execution · Real tests · Honest documentation</sub></p>
+<div align="center">
+
+<code>DISCOVER → DEVELOP → AUTOMATE → VALIDATE → EVOLVE</code>
+
+<sub>Clean code · Clear permissions · Observable workflows · Evidence-based results</sub>
+
+</div>
 
 ---
 
 <div align="center">
-<a href="https://github.com/ns-matrix"><img src="assets/nx-pixel.svg" width="64" alt="NX Matrix logo"/></a>
-<h3>NX MATRIX</h3>
-<p><strong>IDEAS · INTELLIGENCE · IMPACT</strong></p>
-<p>Applied intelligence · Practical automation</p>
-<p><a href="https://github.com/ns-matrix?tab=repositories">Repositories</a> · <a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/nitin-kumar-singh-339210262/">LinkedIn</a></p>
+
+<a href="https://github.com/ns-matrix"><img src="assets/nx-pixel.svg" width="78" alt="NX Matrix logo"/></a>
+
+<h2>NX MATRIX</h2>
+
+<strong>IDEAS &nbsp;·&nbsp; INTELLIGENCE &nbsp;·&nbsp; IMPACT</strong>
+
+<p>Engineering useful software. Building intelligent systems. Automating with purpose.</p>
+
+<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-182534?style=for-the-badge&logo=github&logoColor=A9D9EC" alt="Explore repositories"/></a>
+<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-183E3B?style=for-the-badge&logo=vercel&logoColor=72D9C5" alt="View portfolio"/></a>
+<a href="https://www.linkedin.com/in/nitin-kumar-singh-339210262/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-173454?style=for-the-badge&logo=linkedin&logoColor=A9D9EC" alt="Connect on LinkedIn"/></a>
+
+<p><sub>Local-first thinking · Practical engineering · Responsible AI</sub></p>
+
 </div>
