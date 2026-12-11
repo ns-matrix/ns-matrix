@@ -94,11 +94,11 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 ## Engineering Activity
 
-**Repository language distribution** · Auto-generated from GitHub language bytes (not an assessment of skill proficiency).
+**Repository language distribution** · Automatically detected from public repositories using GitHub language bytes. Not an assessment of skill proficiency.
 
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
+<img src="assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
 </div>
 <!-- AUTO:TECH_HUB:END -->
 
