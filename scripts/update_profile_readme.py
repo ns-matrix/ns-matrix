@@ -159,7 +159,7 @@ def recent_repositories(repos):
         name = str(repo.get("name") or "Repository")
         url = repo.get("html_url") or f"https://github.com/{OWNER}/{name}"
         summary, _ = repo_readme_details(repo)
-        desc = re.sub(r"\\s+", " ", str(summary or repo.get("description") or "Explore source code and documentation.")).strip()[:140]
+        desc = re.sub(r"\s+", " ", str(summary or repo.get("description") or "Explore source code and documentation.")).strip()[:140]
         language = str(repo.get("language") or "Code")
         icon = repo_icon(repo)
         last = parsed_date(repo_activity_date(repo))
@@ -176,7 +176,7 @@ def recent_repositories(repos):
     for i in range(0, len(cards), 2):
         second = cards[i + 1] if i + 1 < len(cards) else '<td width="50%"></td>'
         rows.append('<tr>' + cards[i] + second + '</tr>')
-    return '<table width="100%">' + "\\n".join(rows) + '</table>'
+    return '<table width="100%">' + "\n".join(rows) + '</table>'
 
 
 def repo_readme_details(repo):
@@ -237,7 +237,7 @@ def get_latest_activity_project(repos):
     url = latest.get("html_url") or f"https://github.com/{OWNER}/{name}"
     summary, _features = repo_readme_details(latest)
     description = re.sub(
-        r"\\s+", " ", str(summary or latest.get("description") or "Explore source code, architecture and updates.")
+        r"\s+", " ", str(summary or latest.get("description") or "Explore source code, architecture and updates.")
     ).strip()[:200]
     language = str(latest.get("language") or "Code")
     last_push = parsed_date(repo_activity_date(latest))
@@ -254,7 +254,7 @@ def get_latest_activity_project(repos):
     commit_html = (
         f'<br/><sub>Latest commit: <a href="{html.escape(commit_url, quote=True)}">{html.escape(commit_subject)}</a></sub>'
     ) if commit_subject else ""
-    return "\\n".join([
+    return "\n".join([
         '<table width="100%">',
         '<tr>',
         '<td width="28%" valign="middle" align="center">',
