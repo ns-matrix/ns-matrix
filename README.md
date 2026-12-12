@@ -1,9 +1,11 @@
 <!-- NX MATRIX · GitHub-native profile · Inline HTML and Markdown, no CSS-based banner images -->
 <div align="center">
 
-<a href="https://github.com/ns-matrix"><img src="assets/nx-pixel.svg" alt="NX Matrix pixel logo" width="112" height="112"></a>
+<a href="https://github.com/ns-matrix"><img src="assets/developer-sketchbook.svg" alt="NX Matrix monochrome developer illustration" width="300"></a>
 
-# NX MATRIX
+# NX MATRIX.
+
+*The Developer Sketchbook*
 
 ### NITIN KUMAR SINGH
 
@@ -13,16 +15,16 @@
 
 <p><code>IDEAS → CODE → INTELLIGENCE → AUTOMATION → IMPACT</code></p>
 
-<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-183E3B?style=for-the-badge&logo=vercel&logoColor=72D9C5" alt="Portfolio"/></a>
-<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app/projects-showcase"><img src="https://img.shields.io/badge/PROJECTS_LAB-173454?style=for-the-badge&logo=github&logoColor=A9D9EC" alt="Projects Lab"/></a>
-<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://img.shields.io/badge/SOURCE_CODE-173454?style=for-the-badge&logo=github&logoColor=A9D9EC" alt="Source code"/></a>
-<a href="https://www.linkedin.com/in/nitin-kumar-singh-339210262/"><img src="https://img.shields.io/badge/LINKEDIN-173454?style=for-the-badge&logo=linkedin&logoColor=A9D9EC" alt="LinkedIn"/></a>
+<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-171717?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio"/></a>
+<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app/projects-showcase"><img src="https://img.shields.io/badge/PROJECTS_LAB-171717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Projects Lab"/></a>
+<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://img.shields.io/badge/SOURCE_CODE-171717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Source code"/></a>
+<a href="https://www.linkedin.com/in/nitin-kumar-singh-339210262/"><img src="https://img.shields.io/badge/LINKEDIN-171717?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"/></a>
 
 </div>
 
 ---
 
-## Engineering Profile
+## 01 / A little about me
 
 I'm a **Data Science graduate (University of Mumbai, 2026)** with internship experience on the **AI COE team at the National Stock Exchange of India (NSE)**.
 
@@ -31,27 +33,27 @@ I build and test web applications, local AI systems, browser automation, agent w
 <table align="center" width="100%">
 <tr>
 <td width="50%" valign="top" align="center">
-<h3>💻 Software Engineering</h3>
+<h3>⌘ Software Engineering</h3>
 <p>Web applications, APIs, integrations, debugging, databases and full-stack development.</p>
 </td>
 <td width="50%" valign="top" align="center">
-<h3>🧠 AI Systems</h3>
+<h3>✳ AI Systems</h3>
 <p>Local LLMs, multi-agent architecture, model integrations and developer tools.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-<h3>⚙️ Automation</h3>
+<h3>↻ Automation</h3>
 <p>Playwright, browser control, MCP services, QA workflows and verification.</p>
 </td>
 <td width="50%" valign="top" align="center">
-<h3>📊 Data Intelligence</h3>
+<h3>▥ Data Intelligence</h3>
 <p>Python, data processing, machine learning, experiments and visualisation.</p>
 </td>
 </tr>
 </table>
 
-## Featured Project
+## 02 / Fresh from the lab
 
 <div align="center"><sub>Latest public repository · refreshed automatically from its README and GitHub activity</sub></div>
 
@@ -81,18 +83,18 @@ I build and test web applications, local AI systems, browser automation, agent w
 </table>
 <!-- AUTO:RECENT_REPOS:END -->
 
-## Engineering Toolkit
+## 03 / My engineering toolbox
 
 <sub>Curated core tools and automatically detected public-repository technologies.</sub>
 
 <!-- AUTO:ENGINEERING_TOOLKIT:START -->
 <p align="center"><sub>Core toolkit · curated baseline</sub></p>
-<p align="center"><img src="https://img.shields.io/badge/Python-182534?style=flat-square&amp;logo=python&amp;logoColor=A9D9EC" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-182534?style=flat-square&amp;logo=javascript&amp;logoColor=A9D9EC" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-182534?style=flat-square&amp;logo=typescript&amp;logoColor=A9D9EC" alt="TypeScript" /> <img src="https://img.shields.io/badge/Java-182534?style=flat-square&amp;logo=openjdk&amp;logoColor=A9D9EC" alt="Java" /> <img src="https://img.shields.io/badge/React-182534?style=flat-square&amp;logo=react&amp;logoColor=A9D9EC" alt="React" /> <img src="https://img.shields.io/badge/Node.js-182534?style=flat-square&amp;logo=nodedotjs&amp;logoColor=A9D9EC" alt="Node.js" /> <img src="https://img.shields.io/badge/FastAPI-182534?style=flat-square&amp;logo=fastapi&amp;logoColor=A9D9EC" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-182534?style=flat-square&amp;logo=postgresql&amp;logoColor=A9D9EC" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Git-182534?style=flat-square&amp;logo=git&amp;logoColor=A9D9EC" alt="Git" /> <img src="https://img.shields.io/badge/Docker-182534?style=flat-square&amp;logo=docker&amp;logoColor=A9D9EC" alt="Docker" /> <img src="https://img.shields.io/badge/Ollama-182534?style=flat-square&amp;logo=ollama&amp;logoColor=A9D9EC" alt="Ollama" /> <img src="https://img.shields.io/badge/Scikit-learn-182534?style=flat-square&amp;logo=scikitlearn&amp;logoColor=A9D9EC" alt="Scikit-learn" /></p>
+<p align="center"><img src="https://img.shields.io/badge/Python-171717?style=flat-square&amp;logo=python&amp;logoColor=FFFFFF" alt="Python" /> <img src="https://img.shields.io/badge/JavaScript-171717?style=flat-square&amp;logo=javascript&amp;logoColor=FFFFFF" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-171717?style=flat-square&amp;logo=typescript&amp;logoColor=FFFFFF" alt="TypeScript" /> <img src="https://img.shields.io/badge/Java-171717?style=flat-square&amp;logo=openjdk&amp;logoColor=FFFFFF" alt="Java" /> <img src="https://img.shields.io/badge/React-171717?style=flat-square&amp;logo=react&amp;logoColor=FFFFFF" alt="React" /> <img src="https://img.shields.io/badge/Node.js-171717?style=flat-square&amp;logo=nodedotjs&amp;logoColor=FFFFFF" alt="Node.js" /> <img src="https://img.shields.io/badge/FastAPI-171717?style=flat-square&amp;logo=fastapi&amp;logoColor=FFFFFF" alt="FastAPI" /> <img src="https://img.shields.io/badge/PostgreSQL-171717?style=flat-square&amp;logo=postgresql&amp;logoColor=FFFFFF" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Git-171717?style=flat-square&amp;logo=git&amp;logoColor=FFFFFF" alt="Git" /> <img src="https://img.shields.io/badge/Docker-171717?style=flat-square&amp;logo=docker&amp;logoColor=FFFFFF" alt="Docker" /> <img src="https://img.shields.io/badge/Ollama-171717?style=flat-square&amp;logo=ollama&amp;logoColor=FFFFFF" alt="Ollama" /> <img src="https://img.shields.io/badge/Scikit-learn-171717?style=flat-square&amp;logo=scikitlearn&amp;logoColor=FFFFFF" alt="Scikit-learn" /></p>
 <p align="center"><sub>Also detected in public repositories</sub></p>
-<p align="center"><img src="https://img.shields.io/badge/CSS-182534?style=flat-square&amp;logo=css3&amp;logoColor=A9D9EC" alt="CSS" /> <img src="https://img.shields.io/badge/Express-182534?style=flat-square&amp;logo=express&amp;logoColor=A9D9EC" alt="Express" /> <img src="https://img.shields.io/badge/HTML-182534?style=flat-square&amp;logo=html5&amp;logoColor=A9D9EC" alt="HTML" /> <img src="https://img.shields.io/badge/Kotlin-182534?style=flat-square&amp;logo=kotlin&amp;logoColor=A9D9EC" alt="Kotlin" /> <img src="https://img.shields.io/badge/NumPy-182534?style=flat-square&amp;logo=numpy&amp;logoColor=A9D9EC" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-182534?style=flat-square&amp;logo=pandas&amp;logoColor=A9D9EC" alt="Pandas" /> <img src="https://img.shields.io/badge/Playwright-182534?style=flat-square&amp;logo=playwright&amp;logoColor=A9D9EC" alt="Playwright" /> <img src="https://img.shields.io/badge/Shell-182534?style=flat-square&amp;logo=gnubash&amp;logoColor=A9D9EC" alt="Shell" /> <img src="https://img.shields.io/badge/Streamlit-182534?style=flat-square&amp;logo=streamlit&amp;logoColor=A9D9EC" alt="Streamlit" /> <img src="https://img.shields.io/badge/Vite-182534?style=flat-square&amp;logo=vite&amp;logoColor=A9D9EC" alt="Vite" /></p><p align="center"><sub>Automatically refreshed every six hours. Language detection is based on GitHub metadata; additional tools are inferred from tracked dependency manifests, not proficiency.</sub></p>
+<p align="center"><img src="https://img.shields.io/badge/CSS-171717?style=flat-square&amp;logo=css3&amp;logoColor=FFFFFF" alt="CSS" /> <img src="https://img.shields.io/badge/Express-171717?style=flat-square&amp;logo=express&amp;logoColor=FFFFFF" alt="Express" /> <img src="https://img.shields.io/badge/HTML-171717?style=flat-square&amp;logo=html5&amp;logoColor=FFFFFF" alt="HTML" /> <img src="https://img.shields.io/badge/Kotlin-171717?style=flat-square&amp;logo=kotlin&amp;logoColor=FFFFFF" alt="Kotlin" /> <img src="https://img.shields.io/badge/NumPy-171717?style=flat-square&amp;logo=numpy&amp;logoColor=FFFFFF" alt="NumPy" /> <img src="https://img.shields.io/badge/Pandas-171717?style=flat-square&amp;logo=pandas&amp;logoColor=FFFFFF" alt="Pandas" /> <img src="https://img.shields.io/badge/Playwright-171717?style=flat-square&amp;logo=playwright&amp;logoColor=FFFFFF" alt="Playwright" /> <img src="https://img.shields.io/badge/Shell-171717?style=flat-square&amp;logo=gnubash&amp;logoColor=FFFFFF" alt="Shell" /> <img src="https://img.shields.io/badge/Streamlit-171717?style=flat-square&amp;logo=streamlit&amp;logoColor=FFFFFF" alt="Streamlit" /> <img src="https://img.shields.io/badge/Vite-171717?style=flat-square&amp;logo=vite&amp;logoColor=FFFFFF" alt="Vite" /></p><p align="center"><sub>Automatically refreshed every six hours. Language detection is based on GitHub metadata; additional tools are inferred from tracked dependency manifests, not proficiency.</sub></p>
 <!-- AUTO:ENGINEERING_TOOLKIT:END -->
 
-## Engineering Activity
+## 04 / Engineering activity
 
 **Repository language distribution** · Automatically detected from public repositories using GitHub language bytes. Not an assessment of skill proficiency.
 
@@ -109,7 +111,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <img src="https://img.shields.io/github/last-commit/ns-matrix/ns-matrix?style=flat-square" alt="Last profile commit"/>
 </div>
 
-## How I Build
+## 05 / How I build
 
 <div align="center">
 
@@ -121,11 +123,11 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 <table width="100%">
 <tr>
-<td width="20%" align="center" valign="top"><strong>🔍 DISCOVER</strong><br/><sub>Understand the problem, goals and constraints.</sub></td>
-<td width="20%" align="center" valign="top"><strong>💻 DEVELOP</strong><br/><sub>Design and implement maintainable solutions.</sub></td>
-<td width="20%" align="center" valign="top"><strong>⚡ AUTOMATE</strong><br/><sub>Connect systems and streamline repeatable work.</sub></td>
-<td width="20%" align="center" valign="top"><strong>🛡️ VALIDATE</strong><br/><sub>Test behaviour, reliability and security boundaries.</sub></td>
-<td width="20%" align="center" valign="top"><strong>🚀 EVOLVE</strong><br/><sub>Measure outcomes, learn and improve.</sub></td>
+<td width="20%" align="center" valign="top"><strong>01 · DISCOVER</strong><br/><sub>Understand the problem, goals and constraints.</sub></td>
+<td width="20%" align="center" valign="top"><strong>02 · DEVELOP</strong><br/><sub>Design and implement maintainable solutions.</sub></td>
+<td width="20%" align="center" valign="top"><strong>03 · AUTOMATE</strong><br/><sub>Connect systems and streamline repeatable work.</sub></td>
+<td width="20%" align="center" valign="top"><strong>04 · VALIDATE</strong><br/><sub>Test behaviour, reliability and security boundaries.</sub></td>
+<td width="20%" align="center" valign="top"><strong>05 · EVOLVE</strong><br/><sub>Measure outcomes, learn and improve.</sub></td>
 </tr>
 </table>
 
@@ -143,15 +145,17 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 <a href="https://github.com/ns-matrix"><img src="assets/nx-pixel.svg" width="78" alt="NX Matrix logo"/></a>
 
-<h2>NX MATRIX</h2>
+<h2>Code. Coffee. Curiosity.</h2>
+<p><em>Always learning. Always building.</em></p>
+<h3>NX MATRIX</h3>
 
 <strong>IDEAS &nbsp;·&nbsp; INTELLIGENCE &nbsp;·&nbsp; IMPACT</strong>
 
 <p>Engineering useful software. Building intelligent systems. Automating with purpose.</p>
 
-<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-182534?style=for-the-badge&logo=github&logoColor=A9D9EC" alt="Explore repositories"/></a>
-<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-183E3B?style=for-the-badge&logo=vercel&logoColor=72D9C5" alt="View portfolio"/></a>
-<a href="https://www.linkedin.com/in/nitin-kumar-singh-339210262/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-173454?style=for-the-badge&logo=linkedin&logoColor=A9D9EC" alt="Connect on LinkedIn"/></a>
+<a href="https://github.com/ns-matrix?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-171717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore repositories"/></a>
+<a href="https://portfolio-psi-ochre-jabym9b7ir.vercel.app"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO-171717?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="View portfolio"/></a>
+<a href="https://www.linkedin.com/in/nitin-kumar-singh-339210262/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-171717?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn"/></a>
 
 <p><sub>Local-first thinking · Practical engineering · Responsible AI</sub></p>
 
