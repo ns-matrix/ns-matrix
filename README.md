@@ -60,12 +60,12 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:LATEST_PROJECT:START -->
 <div align="center">
 <p><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>
-<a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/nx-agent-studio/main/assets/nx-agents-logo.webp" width="128" alt="nx-agent-studio logo"/></a>
-<h3><a href="https://github.com/ns-matrix/nx-agent-studio">nx-agent-studio</a></h3>
-<p>Local-first multi-agent orchestration and synthetic QA workspace</p>
-<p><sub>HTML &nbsp;·&nbsp; Last push 2026-12-11</sub></p>
-<p><sub>Latest commit: <a href="https://github.com/ns-matrix/nx-agent-studio/commit/212296d6e659edc8eca35bcac137bf22dbe0a017">Update project title in README</a></sub></p>
-<p><a href="https://github.com/ns-matrix/nx-agent-studio"><strong>Explore project →</strong></a></p>
+<a href="https://github.com/ns-matrix/portfolio"><img src="https://raw.githubusercontent.com/ns-matrix/portfolio/main/assets/icons/favicon.svg" width="128" alt="portfolio logo"/></a>
+<h3><a href="https://github.com/ns-matrix/portfolio">portfolio</a></h3>
+<p>This repository houses the production personal portfolio website for **Nitin Singh**. Built with modern HTML5, CSS3 custom design tokens, and modular vanilla JavaScript, this website is architected for maximum speed, acc</p>
+<p><sub>HTML &nbsp;·&nbsp; Last push 2026-12-12</sub></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/portfolio/commit/792e317b64ff53c6f9ee3c33eca0bba2d65db2e1">Merge pull request #2 from ns-matrix/v3-developer-studio</a></sub></p>
+<p><a href="https://github.com/ns-matrix/portfolio"><strong>Explore project →</strong></a></p>
 </div>
 <!-- AUTO:LATEST_PROJECT:END -->
 
@@ -75,11 +75,11 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 <!-- AUTO:RECENT_REPOS:START -->
 <table align="center" width="92%">
+<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/portfolio"><img src="https://raw.githubusercontent.com/ns-matrix/portfolio/main/assets/icons/favicon.svg" width="64" alt="portfolio logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/portfolio">portfolio</a></strong><br/>This repository houses the production personal portfolio website for **Nitin Singh**. Built with modern HTML5, CSS3 custom design tokens, and modular vanil<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-12</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/nx-agent-studio/main/assets/nx-agents-logo.webp" width="64" alt="nx-agent-studio logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/nx-agent-studio">nx-agent-studio</a></strong><br/>Local-first multi-agent orchestration and synthetic QA workspace<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-11</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-tools-logo.webp" width="64" alt="nx-tools logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></strong><br/>Build once. Deploy automatically. Run anywhere.<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-11</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/karmafireprotection_Backup"><img src="https://raw.githubusercontent.com/ns-matrix/karmafireprotection_Backup/main/assets/logo.png" width="64" alt="karmafireprotection_Backup logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/karmafireprotection_Backup">karmafireprotection_Backup</a></strong><br/>Responsive public website · Admin portal · Review automation<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-10</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/karma-fire-protection"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection/main/assets/logos/logo-dark.webp" width="64" alt="karma-fire-protection logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/karma-fire-protection">karma-fire-protection</a></strong><br/>Business website · Enquiry management · Telegram integration<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr>
-<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/karma-fire-protection0"><img src="https://raw.githubusercontent.com/ns-matrix/karma-fire-protection0/main/assets/logos/logo-dark.webp" width="64" alt="karma-fire-protection0 logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/karma-fire-protection0">karma-fire-protection0</a></strong><br/>Responsive website · Supabase CMS · Role-aware administration<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-08</sub></td></tr>
 </table>
 <!-- AUTO:RECENT_REPOS:END -->
 
@@ -101,7 +101,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
 <img src="assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
-<p><strong>18 repositories scanned &nbsp;·&nbsp; 12 languages detected &nbsp;·&nbsp; 7.69 MiB of language bytes</strong></p>
+<p><strong>18 repositories scanned &nbsp;·&nbsp; 12 languages detected &nbsp;·&nbsp; 7.70 MiB of language bytes</strong></p>
 <p><sub>Automatically refreshed every six hours · Public, non-fork, non-archived repositories · GitHub Linguist statistics</sub></p>
 </div>
 <!-- AUTO:TECH_HUB:END -->
