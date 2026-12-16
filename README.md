@@ -60,12 +60,12 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:LATEST_PROJECT:START -->
 <div align="center">
 <p><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>
-<a href="https://github.com/ns-matrix/nx-play"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="128" alt="nx-play logo"/></a>
-<h3><a href="https://github.com/ns-matrix/nx-play">nx-play</a></h3>
-<p>Browser arcade with Neon Pong, local two-player mode, Easy/Medium/Hard bot mode and QR phone pairing.</p>
-<p><sub>HTML &nbsp;·&nbsp; Last push 2026-12-14</sub></p>
-<p><sub>Latest commit: <a href="https://github.com/ns-matrix/nx-play/commit/e52561b43e1695ed7f724ca53f7825de6e5c9f8b">Add bomb controller action and document arena progression</a></sub></p>
-<p><a href="https://github.com/ns-matrix/nx-play"><strong>Explore project →</strong></a></p>
+<a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="128" alt="AutoTest logo"/></a>
+<h3><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></h3>
+<p>Playwright-powered QA automation and evidence reporting</p>
+<p><sub>HTML &nbsp;·&nbsp; Last push 2026-12-16</sub></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/AutoTest/commit/b39e6046d379d48a44ca5510eb6f003e1dfd04f2">Improve project documentation and repository branding</a></sub></p>
+<p><a href="https://github.com/ns-matrix/AutoTest"><strong>Explore project →</strong></a></p>
 </div>
 <!-- AUTO:LATEST_PROJECT:END -->
 
@@ -75,11 +75,11 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 <!-- AUTO:RECENT_REPOS:START -->
 <table align="center" width="92%">
+<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="64" alt="AutoTest logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></strong><br/>Playwright-powered QA automation and evidence reporting<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-16</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-play"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="nx-play logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/nx-play">nx-play</a></strong><br/>Browser arcade with Neon Pong, local two-player mode, Easy/Medium/Hard bot mode and QR phone pairing.<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-14</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/portfolio"><img src="https://raw.githubusercontent.com/ns-matrix/portfolio/main/assets/icons/favicon.svg" width="64" alt="portfolio logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/portfolio">portfolio</a></strong><br/>This repository houses the production personal portfolio website for **Nitin Singh**. Built with modern HTML5, CSS3 custom design tokens, and modular vanil<br/><sub>JavaScript &nbsp;·&nbsp; Updated 2026-12-14</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/edit-qa-automation"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="edit-qa-automation logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/edit-qa-automation">edit-qa-automation</a></strong><br/>**Local-first, air-gapped Playwright QA and regression platform.** This repository contains a runnable initial application: a FastAPI backend, SQLite evide<br/><sub>Python &nbsp;·&nbsp; Updated 2026-12-14</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-agent-studio"><img src="https://raw.githubusercontent.com/ns-matrix/nx-agent-studio/main/assets/nx-agents-logo.webp" width="64" alt="nx-agent-studio logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/nx-agent-studio">nx-agent-studio</a></strong><br/>Local-first multi-agent orchestration and synthetic QA workspace<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-11</sub></td></tr>
-<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-tools-logo.webp" width="64" alt="nx-tools logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></strong><br/>Build once. Deploy automatically. Run anywhere.<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-11</sub></td></tr>
 </table>
 <!-- AUTO:RECENT_REPOS:END -->
 
