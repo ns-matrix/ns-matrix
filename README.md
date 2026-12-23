@@ -64,7 +64,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <h3><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></h3>
 <p>Build once. Deploy automatically. Run anywhere.</p>
 <p><sub>HTML &nbsp;·&nbsp; Last push 2026-12-23</sub></p>
-<p><sub>Latest commit: <a href="https://github.com/ns-matrix/nx-tools/commit/889a5e5004c520eec005bb82175e12d81377acac">Release EOD Studio v4.1 — Apps Script connector</a></sub></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/nx-tools/commit/05ba90edb105277c30e90bca9e863592080fb373">EOD Studio 5.0: local-first AI planner and verified EOD</a></sub></p>
 <p><a href="https://github.com/ns-matrix/nx-tools"><strong>Explore project →</strong></a></p>
 </div>
 <!-- AUTO:LATEST_PROJECT:END -->
@@ -101,7 +101,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
 <img src="assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
-<p><strong>20 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.19 MiB of language bytes</strong></p>
+<p><strong>20 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.21 MiB of language bytes</strong></p>
 <p><sub>Automatically refreshed every six hours · Public, non-fork, non-archived repositories · GitHub Linguist statistics</sub></p>
 </div>
 <!-- AUTO:TECH_HUB:END -->
