@@ -1,7 +1,7 @@
-<!-- NX MATRIX · GitHub-native profile · Inline HTML and Markdown, no CSS-based banner images -->
+<!-- NX MATRIX · GitHub-native profile · Inline HTML and Markdown, animated SVG banner -->
 <div align="center">
 
-<a href="https://github.com/ns-matrix"><img src="assets/developer-sketchbook.svg" alt="NX Matrix monochrome developer illustration" width="300"></a>
+<a href="https://github.com/ns-matrix"><img src="assets/nx-matrix-banner.svg" alt="NX Matrix — animated developer sketchbook banner" width="100%"></a>
 
 # NX MATRIX.
 
