@@ -60,12 +60,12 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:LATEST_PROJECT:START -->
 <div align="center">
 <p><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>
-<a href="https://github.com/ns-matrix/G-store"><img src="https://raw.githubusercontent.com/ns-matrix/G-store/main/assets/giftoori-icon.svg" width="128" alt="G-store logo"/></a>
-<h3><a href="https://github.com/ns-matrix/G-store">G-store</a></h3>
-<p>Make every gift a little more you.</p>
+<a href="https://github.com/ns-matrix/whatsapp-Agent"><img src="https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-logo.webp" width="128" alt="whatsapp-Agent logo"/></a>
+<h3><a href="https://github.com/ns-matrix/whatsapp-Agent">whatsapp-Agent</a></h3>
+<p>&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-banner.webp&quot; alt=&quot;NX Agent Hub banner&quot; width=&quot;100%&quot;&gt;&lt;/p&gt;</p>
 <p><sub>JavaScript &nbsp;·&nbsp; Last push 2026-12-25</sub></p>
-<p><sub>Latest commit: <a href="https://github.com/ns-matrix/G-store/commit/22abf556e2672b664d8932bce504795e5d96a868">Retire legacy CRM schema and enable dedicated Giftoori customer accounts</a></sub></p>
-<p><a href="https://github.com/ns-matrix/G-store"><strong>Explore project →</strong></a></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/whatsapp-Agent/commit/8f9491994c628c9f33da4e7a6b48323be1f3c845">Merge pull request #2 from ns-matrix/feature/android-termux-24x7</a></sub></p>
+<p><a href="https://github.com/ns-matrix/whatsapp-Agent"><strong>Explore project →</strong></a></p>
 </div>
 <!-- AUTO:LATEST_PROJECT:END -->
 
@@ -75,8 +75,8 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 <!-- AUTO:RECENT_REPOS:START -->
 <table align="center" width="92%">
+<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/whatsapp-Agent"><img src="https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-logo.webp" width="64" alt="whatsapp-Agent logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/whatsapp-Agent">whatsapp-Agent</a></strong><br/>&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-banner.webp&quot; alt=&quot;NX Agent Hub banner&quot; widt<br/><sub>JavaScript &nbsp;·&nbsp; Updated 2026-12-25</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/G-store"><img src="https://raw.githubusercontent.com/ns-matrix/G-store/main/assets/giftoori-icon.svg" width="64" alt="G-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/G-store">G-store</a></strong><br/>Make every gift a little more you.<br/><sub>JavaScript &nbsp;·&nbsp; Updated 2026-12-25</sub></td></tr>
-<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/whatsapp-Agent"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="whatsapp-Agent logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/whatsapp-Agent">whatsapp-Agent</a></strong><br/>Fixes combined customer fields, extinguisher/refilling enquiry flow, queue-time budget and QR quote/receipt/phone-message synchronization. New Company dire<br/><sub>JavaScript &nbsp;·&nbsp; Updated 2026-12-25</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/H-store"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="H-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/H-store">H-store</a></strong><br/>A Valentine gift storefront where visitors can build a custom hamper by selecting **real photographic product previews**, choosing packaging and ribbons, a<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-24</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-tools-logo.webp" width="64" alt="nx-tools logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></strong><br/>Build once. Deploy automatically. Run anywhere.<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-23</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="64" alt="AutoTest logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></strong><br/>Playwright-powered QA automation and evidence reporting<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-23</sub></td></tr>
