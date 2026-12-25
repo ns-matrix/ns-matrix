@@ -62,9 +62,9 @@ I build and test web applications, local AI systems, browser automation, agent w
 <p><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>
 <a href="https://github.com/ns-matrix/whatsapp-Agent"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="128" alt="whatsapp-Agent logo"/></a>
 <h3><a href="https://github.com/ns-matrix/whatsapp-Agent">whatsapp-Agent</a></h3>
-<p>Stop the launcher, `git pull --ff-only`, `upgrade.cmd`, `start-hub.cmd`. Existing environment, DB and QR session remain unchanged. The new default reply engine is **Fast hybrid**. Configure in Skills → Model routing. Exi</p>
-<p><sub>JavaScript &nbsp;·&nbsp; Last push 2026-12-24</sub></p>
-<p><sub>Latest commit: <a href="https://github.com/ns-matrix/whatsapp-Agent/commit/c3c36598cf9ea1a19ed2db5ea10e8f6b20950760">Release v1.5 hybrid conversation engine, bounded LLM latency and Cloud API delivery receip</a></sub></p>
+<p>The recommended **Fast hybrid** engine handles narrow, independent actions using the approved catalogue and customer memory, without waiting for a remote model. Complex, ambiguous or unsupported queries still use the con</p>
+<p><sub>JavaScript &nbsp;·&nbsp; Last push 2026-12-25</sub></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/whatsapp-Agent/commit/67e505df35eaa7834aa4aa3900a9ce10c5e27c54">v1.7.0: grounded smart service intake, booking workflow, auto provider compatibility and C</a></sub></p>
 <p><a href="https://github.com/ns-matrix/whatsapp-Agent"><strong>Explore project →</strong></a></p>
 </div>
 <!-- AUTO:LATEST_PROJECT:END -->
@@ -75,7 +75,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 <!-- AUTO:RECENT_REPOS:START -->
 <table align="center" width="92%">
-<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/whatsapp-Agent"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="whatsapp-Agent logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/whatsapp-Agent">whatsapp-Agent</a></strong><br/>Stop the launcher, `git pull --ff-only`, `upgrade.cmd`, `start-hub.cmd`. Existing environment, DB and QR session remain unchanged. The new default reply en<br/><sub>JavaScript &nbsp;·&nbsp; Updated 2026-12-24</sub></td></tr>
+<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/whatsapp-Agent"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="whatsapp-Agent logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/whatsapp-Agent">whatsapp-Agent</a></strong><br/>The recommended **Fast hybrid** engine handles narrow, independent actions using the approved catalogue and customer memory, without waiting for a remote m<br/><sub>JavaScript &nbsp;·&nbsp; Updated 2026-12-25</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/H-store"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="H-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/H-store">H-store</a></strong><br/>A Valentine gift storefront where visitors can build a custom hamper by selecting **real photographic product previews**, choosing packaging and ribbons, a<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-24</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-tools-logo.webp" width="64" alt="nx-tools logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></strong><br/>Build once. Deploy automatically. Run anywhere.<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-23</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="64" alt="AutoTest logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></strong><br/>Playwright-powered QA automation and evidence reporting<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-23</sub></td></tr>
@@ -101,7 +101,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
 <img src="assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
-<p><strong>22 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.42 MiB of language bytes</strong></p>
+<p><strong>22 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.47 MiB of language bytes</strong></p>
 <p><sub>Automatically refreshed every six hours · Public, non-fork, non-archived repositories · GitHub Linguist statistics</sub></p>
 </div>
 <!-- AUTO:TECH_HUB:END -->
