@@ -101,7 +101,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
 <img src="assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
-<p><strong>23 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.67 MiB of language bytes</strong></p>
+<p><strong>23 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.68 MiB of language bytes</strong></p>
 <p><sub>Automatically refreshed every six hours · Public, non-fork, non-archived repositories · GitHub Linguist statistics</sub></p>
 </div>
 <!-- AUTO:TECH_HUB:END -->
