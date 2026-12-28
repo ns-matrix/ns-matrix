@@ -64,7 +64,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <h3><a href="https://github.com/ns-matrix/G-store">G-store</a></h3>
 <p>Make every gift a little more you.</p>
 <p><sub>PLpgSQL &nbsp;·&nbsp; Last push 2026-12-28</sub></p>
-<p><sub>Latest commit: <a href="https://github.com/ns-matrix/G-store/commit/a0c1e68ecafbdee96669784c39486fdbbbc4fe9c">Keep test listings out of featured results and skip Three.js on unsupported devices</a></sub></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/G-store/commit/3a896ab195066b3786ca8674cd04ee47d3668b05">Fit mobile product photos and condense seller controls and order cards</a></sub></p>
 <p><a href="https://github.com/ns-matrix/G-store"><strong>Explore project →</strong></a></p>
 </div>
 <!-- AUTO:LATEST_PROJECT:END -->
@@ -101,7 +101,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
 <img src="assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
-<p><strong>23 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.77 MiB of language bytes</strong></p>
+<p><strong>23 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.82 MiB of language bytes</strong></p>
 <p><sub>Automatically refreshed every six hours · Public, non-fork, non-archived repositories · GitHub Linguist statistics</sub></p>
 </div>
 <!-- AUTO:TECH_HUB:END -->
