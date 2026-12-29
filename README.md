@@ -60,12 +60,12 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:LATEST_PROJECT:START -->
 <div align="center">
 <p><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>
-<a href="https://github.com/ns-matrix/G-store"><img src="https://raw.githubusercontent.com/ns-matrix/G-store/main/assets/brand/favicon-32.png" width="128" alt="G-store logo"/></a>
-<h3><a href="https://github.com/ns-matrix/G-store">G-store</a></h3>
-<p>Make every gift a little more you.</p>
-<p><sub>PLpgSQL &nbsp;·&nbsp; Last push 2026-12-28</sub></p>
-<p><sub>Latest commit: <a href="https://github.com/ns-matrix/G-store/commit/88830983861bc51ecd6830772981a6edbb80811b">Price hamper packaging consistently in seller quotes, COD, tracking and invoices</a></sub></p>
-<p><a href="https://github.com/ns-matrix/G-store"><strong>Explore project →</strong></a></p>
+<a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="128" alt="AutoTest logo"/></a>
+<h3><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></h3>
+<p>Playwright-powered QA automation and evidence reporting</p>
+<p><sub>HTML &nbsp;·&nbsp; Last push 2026-12-29</sub></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/AutoTest/commit/ad3e059e1d179a796e6256db8ada55e3e913ab22">Merge pull request #4 from ns-matrix/feature/offline-case-replay</a></sub></p>
+<p><a href="https://github.com/ns-matrix/AutoTest"><strong>Explore project →</strong></a></p>
 </div>
 <!-- AUTO:LATEST_PROJECT:END -->
 
@@ -75,11 +75,11 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 <!-- AUTO:RECENT_REPOS:START -->
 <table align="center" width="92%">
-<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/G-store"><img src="https://raw.githubusercontent.com/ns-matrix/G-store/main/assets/brand/favicon-32.png" width="64" alt="G-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/G-store">G-store</a></strong><br/>Make every gift a little more you.<br/><sub>PLpgSQL &nbsp;·&nbsp; Updated 2026-12-28</sub></td></tr>
+<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="64" alt="AutoTest logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></strong><br/>Playwright-powered QA automation and evidence reporting<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-29</sub></td></tr>
+<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/G-store"><img src="https://raw.githubusercontent.com/ns-matrix/G-store/main/assets/brand/favicon-32.png" width="64" alt="G-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/G-store">G-store</a></strong><br/>Make every gift a little more you.<br/><sub>PLpgSQL &nbsp;·&nbsp; Updated 2026-12-29</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/whatsapp-Agent"><img src="https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-logo.webp" width="64" alt="whatsapp-Agent logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/whatsapp-Agent">whatsapp-Agent</a></strong><br/>&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-banner.webp&quot; alt=&quot;NX Agent Hub banner&quot; widt<br/><sub>JavaScript &nbsp;·&nbsp; Updated 2026-12-25</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/H-store"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="H-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/H-store">H-store</a></strong><br/>A Valentine gift storefront where visitors can build a custom hamper by selecting **real photographic product previews**, choosing packaging and ribbons, a<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-24</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-tools"><img src="https://raw.githubusercontent.com/ns-matrix/nx-tools/main/assets/nx-tools-logo.webp" width="64" alt="nx-tools logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/nx-tools">nx-tools</a></strong><br/>Build once. Deploy automatically. Run anywhere.<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-23</sub></td></tr>
-<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="64" alt="AutoTest logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></strong><br/>Playwright-powered QA automation and evidence reporting<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-23</sub></td></tr>
 </table>
 <!-- AUTO:RECENT_REPOS:END -->
 
@@ -101,7 +101,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
 <img src="assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
-<p><strong>23 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.90 MiB of language bytes</strong></p>
+<p><strong>23 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 8.98 MiB of language bytes</strong></p>
 <p><sub>Automatically refreshed every six hours · Public, non-fork, non-archived repositories · GitHub Linguist statistics</sub></p>
 </div>
 <!-- AUTO:TECH_HUB:END -->
