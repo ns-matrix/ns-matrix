@@ -63,8 +63,8 @@ I build and test web applications, local AI systems, browser automation, agent w
 <a href="https://github.com/ns-matrix/G-store"><img src="https://raw.githubusercontent.com/ns-matrix/G-store/main/assets/brand/favicon-32.png" width="128" alt="G-store logo"/></a>
 <h3><a href="https://github.com/ns-matrix/G-store">G-store</a></h3>
 <p>Make every gift a little more you.</p>
-<p><sub>PLpgSQL &nbsp;·&nbsp; Last push 2026-12-29</sub></p>
-<p><sub>Latest commit: <a href="https://github.com/ns-matrix/G-store/commit/2c56bba001a00f64b5e94a54a8f7dcfa8bd9a2de">Show account and seller summaries first and clear routine feedback after actions</a></sub></p>
+<p><sub>PLpgSQL &nbsp;·&nbsp; Last push 2026-12-30</sub></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/G-store/commit/851ad5369c255f40a4d161240da210789f6a310e">Keep mobile form fields, save actions and payment dialogs within the visual viewport</a></sub></p>
 <p><a href="https://github.com/ns-matrix/G-store"><strong>Explore project →</strong></a></p>
 </div>
 <!-- AUTO:LATEST_PROJECT:END -->
@@ -75,7 +75,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 <!-- AUTO:RECENT_REPOS:START -->
 <table align="center" width="92%">
-<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/G-store"><img src="https://raw.githubusercontent.com/ns-matrix/G-store/main/assets/brand/favicon-32.png" width="64" alt="G-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/G-store">G-store</a></strong><br/>Make every gift a little more you.<br/><sub>PLpgSQL &nbsp;·&nbsp; Updated 2026-12-29</sub></td></tr>
+<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/G-store"><img src="https://raw.githubusercontent.com/ns-matrix/G-store/main/assets/brand/favicon-32.png" width="64" alt="G-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/G-store">G-store</a></strong><br/>Make every gift a little more you.<br/><sub>PLpgSQL &nbsp;·&nbsp; Updated 2026-12-30</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="64" alt="AutoTest logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></strong><br/>Playwright-powered QA automation and evidence reporting<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-29</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/whatsapp-Agent"><img src="https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-logo.webp" width="64" alt="whatsapp-Agent logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/whatsapp-Agent">whatsapp-Agent</a></strong><br/>&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-banner.webp&quot; alt=&quot;NX Agent Hub banner&quot; widt<br/><sub>JavaScript &nbsp;·&nbsp; Updated 2026-12-25</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/H-store"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="H-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/H-store">H-store</a></strong><br/>A Valentine gift storefront where visitors can build a custom hamper by selecting **real photographic product previews**, choosing packaging and ribbons, a<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-24</sub></td></tr>
@@ -101,7 +101,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
 <img src="assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
-<p><strong>23 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 9.18 MiB of language bytes</strong></p>
+<p><strong>23 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 9.20 MiB of language bytes</strong></p>
 <p><sub>Automatically refreshed every six hours · Public, non-fork, non-archived repositories · GitHub Linguist statistics</sub></p>
 </div>
 <!-- AUTO:TECH_HUB:END -->
