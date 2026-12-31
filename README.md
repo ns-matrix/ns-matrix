@@ -60,12 +60,12 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:LATEST_PROJECT:START -->
 <div align="center">
 <p><sub>✦ NX MATRIX · LATEST PUBLIC BUILD</sub></p>
-<a href="https://github.com/ns-matrix/NX-STANDROID"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="128" alt="NX-STANDROID logo"/></a>
-<h3><a href="https://github.com/ns-matrix/NX-STANDROID">NX-STANDROID</a></h3>
-<p>An iPhone-StandBy-style screen for Android, written in Kotlin and Jetpack Compose.</p>
-<p><sub>Kotlin &nbsp;·&nbsp; Last push 2026-12-31</sub></p>
-<p><sub>Latest commit: <a href="https://github.com/ns-matrix/NX-STANDROID/commit/22a5708442d85502d96db561015dcf6a2d495c41">Add lite build without notification access</a></sub></p>
-<p><a href="https://github.com/ns-matrix/NX-STANDROID"><strong>Explore project →</strong></a></p>
+<a href="https://github.com/ns-matrix/nx-whatsapp"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="128" alt="nx-whatsapp logo"/></a>
+<h3><a href="https://github.com/ns-matrix/nx-whatsapp">nx-whatsapp</a></h3>
+<p>**Android phone** — [Termux setup and troubleshooting](termux/README.md). Run `bash termux/start.sh` from the cloned project in Termux. The browser opens a private local workspace in Simulation. Phone and PC data are sep</p>
+<p><sub>TypeScript &nbsp;·&nbsp; Last push 2026-12-31</sub></p>
+<p><sub>Latest commit: <a href="https://github.com/ns-matrix/nx-whatsapp/commit/483150910e0b4e2098a9414941c1bd3b394d07cc">Merge pull request #2 from ns-matrix/feature/mobile-product-media</a></sub></p>
+<p><a href="https://github.com/ns-matrix/nx-whatsapp"><strong>Explore project →</strong></a></p>
 </div>
 <!-- AUTO:LATEST_PROJECT:END -->
 
@@ -75,8 +75,8 @@ I build and test web applications, local AI systems, browser automation, agent w
 
 <!-- AUTO:RECENT_REPOS:START -->
 <table align="center" width="92%">
-<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/NX-STANDROID"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="NX-STANDROID logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/NX-STANDROID">NX-STANDROID</a></strong><br/>An iPhone-StandBy-style screen for Android, written in Kotlin and Jetpack Compose.<br/><sub>Kotlin &nbsp;·&nbsp; Updated 2026-12-31</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/nx-whatsapp"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="nx-whatsapp logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/nx-whatsapp">nx-whatsapp</a></strong><br/>**Android phone** — [Termux setup and troubleshooting](termux/README.md). Run `bash termux/start.sh` from the cloned project in Termux. The browser opens a<br/><sub>TypeScript &nbsp;·&nbsp; Updated 2026-12-31</sub></td></tr>
+<tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/NX-STANDROID"><img src="https://raw.githubusercontent.com/ns-matrix/ns-matrix/main/assets/nx-pixel.svg" width="64" alt="NX-STANDROID logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/NX-STANDROID">NX-STANDROID</a></strong><br/>An iPhone-StandBy-style screen for Android, written in Kotlin and Jetpack Compose.<br/><sub>Kotlin &nbsp;·&nbsp; Updated 2026-12-31</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/AutoTest"><img src="https://raw.githubusercontent.com/ns-matrix/AutoTest/main/assets/logo.svg" width="64" alt="AutoTest logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/AutoTest">AutoTest</a></strong><br/>Playwright-powered QA automation and evidence reporting<br/><sub>HTML &nbsp;·&nbsp; Updated 2026-12-31</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/G-store"><img src="https://raw.githubusercontent.com/ns-matrix/G-store/main/assets/brand/favicon-32.png" width="64" alt="G-store logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/G-store">G-store</a></strong><br/>Make every gift a little more you.<br/><sub>PLpgSQL &nbsp;·&nbsp; Updated 2026-12-30</sub></td></tr>
 <tr><td width="100" align="center" valign="middle"><a href="https://github.com/ns-matrix/whatsapp-Agent"><img src="https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-logo.webp" width="64" alt="whatsapp-Agent logo"/></a></td><td valign="middle" align="center"><strong><a href="https://github.com/ns-matrix/whatsapp-Agent">whatsapp-Agent</a></strong><br/>&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ns-matrix/whatsapp-Agent/main/assets/nx-agent-hub-banner.webp&quot; alt=&quot;NX Agent Hub banner&quot; widt<br/><sub>JavaScript &nbsp;·&nbsp; Updated 2026-12-25</sub></td></tr>
@@ -101,7 +101,7 @@ I build and test web applications, local AI systems, browser automation, agent w
 <!-- AUTO:TECH_HUB:START -->
 <div align="center">
 <img src="assets/tech-hub-pie.svg" width="100%" alt="Auto-generated pie chart of GitHub language-byte distribution" />
-<p><strong>25 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 9.50 MiB of language bytes</strong></p>
+<p><strong>25 repositories scanned &nbsp;·&nbsp; 14 languages detected &nbsp;·&nbsp; 9.67 MiB of language bytes</strong></p>
 <p><sub>Automatically refreshed every six hours · Public, non-fork, non-archived repositories · GitHub Linguist statistics</sub></p>
 </div>
 <!-- AUTO:TECH_HUB:END -->
